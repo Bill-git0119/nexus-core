@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T07:31:34.840189+00:00",
+  "generated_at": "2026-11-29T06:29:12.124300+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
@@ -17,52 +17,22 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-11-27T07:31:32.318857+00:00",
+        "checked_at": "2026-11-29T06:29:10.529419+00:00",
         "independent_sources": [
           {
-            "title": "Taiwan's Strategic Shift Toward Smart Manufacturing",
-            "url": "https://www.market-prospects.com/articles/taiwan-s-strategic-shift-toward-smart-manufacturing-opportunities-for-global-buyers-and-local-innovators",
-            "source": "Market Prospects"
+            "title": "SemiVision's Post",
+            "url": "https://www.linkedin.com/posts/semivision_when-everyone-wants-to-replicate-taiwan-activity-7508838216469409792-K4Rz",
+            "source": "LinkedIn · SemiVision"
           },
           {
-            "title": "Taiwan Begins Exporting the Same Semiconductor Industry ...",
-            "url": "https://www.dailydebasement.com/taiwan-begins-exporting-the-same-semiconductor-industry-that-makes-invading-taiwan-a-terrible-idea/",
-            "source": "dailydebasement.com"
+            "title": "ELI5: Why are we so dependent on Taiwan for microchips? ...",
+            "url": "https://www.reddit.com/r/explainlikeimfive/comments/tdzecg/eli5_why_are_we_so_dependent_on_taiwan_for/",
+            "source": "Reddit · r/explainlikeimfive"
           },
           {
-            "title": "Decoupling from Dependence: The Global Semiconductor ...",
-            "url": "https://www.blog.baldengineering.com/2024/12/decoupling-from-dependence-global.html",
-            "source": "baldengineering.com"
-          }
-        ]
-      }
-    },
-    {
-      "title": "The longevity boom is getting ahead of the science",
-      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
-      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
-      "source": "Al Jazeera",
-      "date": "Sep 27, 2026",
-      "domain": "Longevity/Sports Medicine",
-      "verification": {
-        "status": "verified",
-        "method": "cross-reference",
-        "checked_at": "2026-11-27T07:31:33.720766+00:00",
-        "independent_sources": [
-          {
-            "title": "The longevity boom is getting ahead of the science",
-            "url": "https://www.globalwellnesssummit.com/blog/the-longevity-boom-is-getting-ahead-of-the-science/",
-            "source": "Global Wellness Summit"
-          },
-          {
-            "title": "Bridging expectations and science: a roadmap for the future of ...",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12213962/",
-            "source": "National Institutes of Health (NIH) | (.gov)"
-          },
-          {
-            "title": "Longevity science and how it's shaping the athletic landscape",
-            "url": "https://business.columbia.edu/insights/longevity-science-and-how-its-shaping-athletic-landscape",
-            "source": "Columbia Business School"
+            "title": "Semiconductors power everything from AI to smartphones ...",
+            "url": "https://www.facebook.com/bloombergbusiness/videos/semiconductors-power-everything-from-ai-to-smartphones-but-making-them-is-a-comp/3514811421991722/",
+            "source": "Facebook · Bloomberg"
           }
         ]
       }
@@ -77,22 +47,52 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-11-27T07:31:34.840164+00:00",
+        "checked_at": "2026-11-29T06:29:11.407189+00:00",
         "independent_sources": [
-          {
-            "title": "Chemically induced reprogramming to reverse cellular aging",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373966/",
-            "source": "National Institutes of Health (NIH) | (.gov)"
-          },
-          {
-            "title": "Can cellular reprogramming reverse aging in cells?",
-            "url": "https://www.facebook.com/gladstoneinstitutes/posts/in-2006-shinya-yamanaka-revealed-something-remarkable-mature-cells-could-be-repr/1660046262794735/",
-            "source": "Facebook · Gladstone Institutes"
-          },
           {
             "title": "Shinya Yamanaka Made Cells Young Again. Can That ...",
             "url": "https://healthspanaction.org/shinya-yamanaka-made-cells-young-again-can-that-reverse-aging/",
             "source": "Healthspan Action Coalition"
+          },
+          {
+            "title": "Shinya Yamanaka Made Cells Young Again. Can That ...",
+            "url": "https://www.yahoo.com/news/science/articles/shinya-yamanaka-made-cells-young-130110013.html",
+            "source": "Yahoo"
+          },
+          {
+            "title": "Rejuvenating cells, reversing aging: Yamanaka factors in ...",
+            "url": "https://vanderbiltvanguard.com/rejuvenating-cells-reversing-aging-yamanaka-factors-in-medicine/",
+            "source": "- Vanderbilt Vanguard"
+          }
+        ]
+      }
+    },
+    {
+      "title": "The longevity boom is getting ahead of the science",
+      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
+      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
+      "source": "Al Jazeera",
+      "date": "Sep 27, 2026",
+      "domain": "Longevity/Sports Medicine",
+      "verification": {
+        "status": "verified",
+        "method": "cross-reference",
+        "checked_at": "2026-11-29T06:29:12.124212+00:00",
+        "independent_sources": [
+          {
+            "title": "The longevity boom is getting ahead of the science",
+            "url": "https://www.globalwellnesssummit.com/blog/the-longevity-boom-is-getting-ahead-of-the-science/",
+            "source": "Global Wellness Summit"
+          },
+          {
+            "title": "The longevity boom is getting ahead of the science",
+            "url": "https://www.instagram.com/p/DdzAty3mksc/",
+            "source": "Instagram · umlegacypress"
+          },
+          {
+            "title": "Bridging expectations and science: a roadmap for the future of ...",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12213962/",
+            "source": "National Institutes of Health (NIH) | (.gov)"
           }
         ]
       }
