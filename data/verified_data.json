@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:29:12.124300+00:00",
+  "generated_at": "2026-12-01T15:05:45.176588+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
@@ -10,14 +10,14 @@
     {
       "title": "When Everyone Wants to Replicate Taiwan: The Semiconductor Supply Chain Enters the Age of Localization",
       "url": "https://tspasemiconductor.substack.com/p/when-everyone-wants-to-replicate",
-      "snippet": "TPCA Show 2026 brings together 670 international brands and 1,830 booths, with over 70,000 professional buyers expected worldwide — reaching...",
+      "snippet": "Original Article By SemiVision Reserach [Reading time: 10 mins]",
       "source": "semivision",
       "date": "Sep 24, 2026",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-11-29T06:29:10.529419+00:00",
+        "checked_at": "2026-12-01T15:05:42.607695+00:00",
         "independent_sources": [
           {
             "title": "SemiVision's Post",
@@ -47,22 +47,22 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-11-29T06:29:11.407189+00:00",
+        "checked_at": "2026-12-01T15:05:44.036276+00:00",
         "independent_sources": [
           {
-            "title": "Shinya Yamanaka Made Cells Young Again. Can That ...",
-            "url": "https://healthspanaction.org/shinya-yamanaka-made-cells-young-again-can-that-reverse-aging/",
-            "source": "Healthspan Action Coalition"
+            "title": "Can we actually make an old cell younger? One ...",
+            "url": "https://www.instagram.com/reel/DcUZzYLsfnD/",
+            "source": "Instagram · ptreacy"
           },
           {
-            "title": "Shinya Yamanaka Made Cells Young Again. Can That ...",
-            "url": "https://www.yahoo.com/news/science/articles/shinya-yamanaka-made-cells-young-130110013.html",
+            "title": "This method to reverse cellular aging is about to be tested ...",
+            "url": "https://www.yahoo.com/news/articles/method-reverse-cellular-aging-tested-103000181.html",
             "source": "Yahoo"
           },
           {
-            "title": "Rejuvenating cells, reversing aging: Yamanaka factors in ...",
-            "url": "https://vanderbiltvanguard.com/rejuvenating-cells-reversing-aging-yamanaka-factors-in-medicine/",
-            "source": "- Vanderbilt Vanguard"
+            "title": "Can Yamanaka Factors Reverse Aging? Mind-Blowing Science ...",
+            "url": "https://www.facebook.com/JackOsbourneOfficial/posts/can-yamanaka-factors-reverse-aging-mind-blowing-science-dr-yamanakas-genes-could/1273047344192686/",
+            "source": "Facebook · Jack Osbourne"
           }
         ]
       }
@@ -77,7 +77,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-11-29T06:29:12.124212+00:00",
+        "checked_at": "2026-12-01T15:05:45.176494+00:00",
         "independent_sources": [
           {
             "title": "The longevity boom is getting ahead of the science",

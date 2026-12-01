@@ -16,7 +16,7 @@ tags: ["半導體／台股供應鏈", "Nexus自動產出"]
 
 ### 摘要
 
-TPCA Show 2026 brings together 670 international brands and 1,830 booths, with over 70,000 professional buyers expected worldwide — reaching...
+Original Article By SemiVision Reserach [Reading time: 10 mins]
 
 本篇報導來自 **semivision**，經本系統交叉比對多個獨立來源後確認其可信度。
 
@@ -65,7 +65,7 @@ TPCA Show 2026 brings together 670 international brands and 1,830 booths, with o
 ---
 
 *本文由 Nexus System 自動產生，所有資料均經過驗證，符合零幻覺政策。*
-*產生時間：2026-11-29 06:29 UTC*
+*產生時間：2026-12-01 15:05 UTC*
 
 
-> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：ChipInsider, XPG, ExampleBroker, SupplyVue）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。
+> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：XPG, SupplyVue, ExampleBroker, ChipInsider）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。
