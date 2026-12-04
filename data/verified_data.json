@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:05:45.176588+00:00",
+  "generated_at": "2026-12-04T00:27:48.820965+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
@@ -17,7 +17,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-01T15:05:42.607695+00:00",
+        "checked_at": "2026-12-04T00:27:46.275015+00:00",
         "independent_sources": [
           {
             "title": "SemiVision's Post",
@@ -25,14 +25,14 @@
             "source": "LinkedIn · SemiVision"
           },
           {
-            "title": "ELI5: Why are we so dependent on Taiwan for microchips? ...",
-            "url": "https://www.reddit.com/r/explainlikeimfive/comments/tdzecg/eli5_why_are_we_so_dependent_on_taiwan_for/",
-            "source": "Reddit · r/explainlikeimfive"
-          },
-          {
             "title": "Semiconductors power everything from AI to smartphones ...",
             "url": "https://www.facebook.com/bloombergbusiness/videos/semiconductors-power-everything-from-ai-to-smartphones-but-making-them-is-a-comp/3514811421991722/",
             "source": "Facebook · Bloomberg"
+          },
+          {
+            "title": "The Semiconductor Supply Chain Enters the Age of Localization",
+            "url": "https://zerograv.com.tw/news/show.php?id=95863",
+            "source": "zerograv.com.tw"
           }
         ]
       }
@@ -47,12 +47,12 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-01T15:05:44.036276+00:00",
+        "checked_at": "2026-12-04T00:27:47.258596+00:00",
         "independent_sources": [
           {
-            "title": "Can we actually make an old cell younger? One ...",
-            "url": "https://www.instagram.com/reel/DcUZzYLsfnD/",
-            "source": "Instagram · ptreacy"
+            "title": "Aging may not be as biologically irreversible as scientists ...",
+            "url": "https://www.facebook.com/groups/1530461628066045/posts/1751361129309426/",
+            "source": "Facebook · Professor Brian Cox lover"
           },
           {
             "title": "This method to reverse cellular aging is about to be tested ...",
@@ -60,9 +60,9 @@
             "source": "Yahoo"
           },
           {
-            "title": "Can Yamanaka Factors Reverse Aging? Mind-Blowing Science ...",
-            "url": "https://www.facebook.com/JackOsbourneOfficial/posts/can-yamanaka-factors-reverse-aging-mind-blowing-science-dr-yamanakas-genes-could/1273047344192686/",
-            "source": "Facebook · Jack Osbourne"
+            "title": "What if we could partially reset cellular aging and change how ...",
+            "url": "https://www.instagram.com/reel/DedJ5YNMd9n/",
+            "source": "Instagram · iamrichhandley"
           }
         ]
       }
@@ -77,7 +77,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-01T15:05:45.176494+00:00",
+        "checked_at": "2026-12-04T00:27:48.820879+00:00",
         "independent_sources": [
           {
             "title": "The longevity boom is getting ahead of the science",
