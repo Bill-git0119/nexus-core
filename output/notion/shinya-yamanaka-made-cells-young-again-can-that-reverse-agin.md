@@ -43,9 +43,9 @@ Twenty years after his Nobel-winning discovery, doctors are using Yamanaka's cel
 ### 參考來源
 
 - 原始來源：[Time Magazine](https://time.com/collection/longevity-leaders/2026/shinya-yamanaka/)
-- 佐證來源：[Aging may not be as biologically irreversible as scientists ...](https://www.facebook.com/groups/1530461628066045/posts/1751361129309426/)
-- 佐證來源：[This method to reverse cellular aging is about to be tested ...](https://www.yahoo.com/news/articles/method-reverse-cellular-aging-tested-103000181.html)
-- 佐證來源：[What if we could partially reset cellular aging and change how ...](https://www.instagram.com/reel/DedJ5YNMd9n/)
+- 佐證來源：[Chemically induced reprogramming to reverse cellular aging](https://pmc.ncbi.nlm.nih.gov/articles/PMC10373966/)
+- 佐證來源：[Can cellular reprogramming reverse aging in cells?](https://www.facebook.com/gladstoneinstitutes/posts/in-2006-shinya-yamanaka-revealed-something-remarkable-mature-cells-could-be-repr/1660046262794735/)
+- 佐證來源：[Yamanaka factors have changed the way scientists think about ...](https://www.facebook.com/profvalterlongo/posts/yamanaka-factors-have-changed-the-way-scientists-think-about-cellular-aging-and/1660440242112332/)
 
 ### 相關資源
 
@@ -61,7 +61,7 @@ Twenty years after his Nobel-winning discovery, doctors are using Yamanaka's cel
 ---
 
 *本文由 Nexus System 自動產生，所有資料均經過驗證，符合零幻覺政策。*
-*產生時間：2026-12-04 00:27 UTC*
+*產生時間：2026-12-05 06:50 UTC*
 
 
-> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：LongevityLab, HealthPro, SportsMedHub）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。
+> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：SportsMedHub, LongevityLab, HealthPro）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。
