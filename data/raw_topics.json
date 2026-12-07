@@ -1,42 +1,51 @@
 {
-  "generated_at": "2026-12-05T06:50:26.322671+00:00",
+  "generated_at": "2026-12-07T07:07:25.095278+00:00",
   "total_topics": 8,
   "topics": [
     {
-      "title": "Taiwan Semiconductor vs. ASML: The AI Revolution Is Big Enough for Both. Here's the Better Buy.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-semiconductor-vs-asml-ai-153502086.html",
-      "snippet": "These companies are both sitting at the top of the AI food chain.",
-      "source": "Yahoo Finance",
-      "date": "15 hours ago",
+      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
+      "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "snippet": "President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world's leading producer of...",
+      "source": "The New York Times",
+      "date": "2 days ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
-      "url": "https://www.fool.com/investing/2026/12/04/apple-and-nvidia-can-t-make-their-chips-without-this-foundry-company-here-s-why-its-stock-could-soar/",
-      "snippet": "Nvidia and Apple are chasing AI in very different ways, but both depend on the same chip manufacturer, and its growth numbers are...",
-      "source": "The Motley Fool",
-      "date": "18 hours ago",
-      "domain": "Semiconductor/Taiwan Stock Supply Chain",
-      "query": "TSMC stock market latest"
-    },
-    {
-      "title": "Memory chip CEO warns 2027 shortage will be so bad that ‘even money can’t buy goods’",
-      "url": "https://fortune.com/2026/11/10/team-group-ceo-memory-chip-shortage-2027-even-money-cant-buy-goods/",
-      "snippet": "The CEO of Taiwanese memory maker Team Group says the global memory chip shortage is about to get worse, to the point where “even money...",
-      "source": "Fortune",
-      "date": "3 weeks ago",
-      "domain": "Semiconductor/Taiwan Stock Supply Chain",
-      "query": "global chip shortage update 2026"
-    },
-    {
-      "title": "Samsung sees AI chip shortage worsening, keeps investors in suspense on returns",
-      "url": "https://www.reuters.com/world/china/samsung-posts-record-profit-q3-ai-chip-boom-2026-10-29/",
-      "snippet": "Samsung Electronics posted a 15-fold jump in quarterly chip profit on Thursday, powered by the AI boom, but its ‌shares tumbled as investors...",
+      "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
+      "url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
+      "snippet": "PHOENIX, Dec 4 (Reuters) - Taiwanese chipmaker TSMC (2330.TW) , opens new tab will invest an additional $100 ​billion in the US,...",
       "source": "Reuters",
-      "date": "1 month ago",
+      "date": "2 days ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
-      "query": "global chip shortage update 2026"
+      "query": "Taiwan semiconductor supply chain news today"
+    },
+    {
+      "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+      "snippet": "Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny...",
+      "source": "Bloomberg",
+      "date": "1 day ago",
+      "domain": "Semiconductor/Taiwan Stock Supply Chain",
+      "query": "Taiwan semiconductor supply chain news today"
+    },
+    {
+      "title": "TSMC Reportedly Slashes Advanced 1-nanometer Chip Development Timeline From 28 Months To 22 Months By Reworking How It Develops Advanced Processes",
+      "url": "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/",
+      "snippet": "The Taiwan Semiconductor Manufacturing Company (TSMC) has managed to reduce its development timeline for the next-generation 1-nanometer...",
+      "source": "Wccftech",
+      "date": "2 days ago",
+      "domain": "Semiconductor/Taiwan Stock Supply Chain",
+      "query": "Taiwan semiconductor supply chain news today"
+    },
+    {
+      "title": "A New Beauty Standard: Best Breakthrough Brands",
+      "url": "https://beautymatter.com/articles/a-new-beauty-standard-best-breakthrough-brands",
+      "snippet": "Meet the 2026 BeautyMatter Awards Best Breakthrough Beauty Brand finalists: Fulton & Roark, Hairification, INSTYTUTUM, Nakery Beauty,...",
+      "source": "BeautyMatter",
+      "date": "12 hours ago",
+      "domain": "Longevity/Sports Medicine",
+      "query": "longevity science breakthrough 2026"
     },
     {
       "title": "Rejuvenation breakthrough: Scientists reverse 60 years of aging in human cells",
@@ -53,15 +62,6 @@
       "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
       "source": "Al Jazeera",
       "date": "Sep 27, 2026",
-      "domain": "Longevity/Sports Medicine",
-      "query": "longevity science breakthrough 2026"
-    },
-    {
-      "title": "Shinya Yamanaka Made Cells Young Again. Can That Reverse Aging?",
-      "url": "https://time.com/collection/longevity-leaders/2026/shinya-yamanaka/",
-      "snippet": "Twenty years after his Nobel-winning discovery, doctors are using Yamanaka's cell-reprogramming breakthrough to treat real patients—and...",
-      "source": "Time Magazine",
-      "date": "Aug 21, 2026",
       "domain": "Longevity/Sports Medicine",
       "query": "longevity science breakthrough 2026"
     },

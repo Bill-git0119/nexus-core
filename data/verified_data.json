@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T06:50:28.058549+00:00",
+  "generated_at": "2026-12-07T07:07:26.442875+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
-    "verified": 2,
-    "discarded": 6
+    "verified": 1,
+    "discarded": 7
   },
   "verified_topics": [
     {
@@ -17,52 +17,22 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-05T06:50:27.354867+00:00",
+        "checked_at": "2026-12-07T07:07:26.442751+00:00",
         "independent_sources": [
           {
-            "title": "The longevity boom is getting ahead of the science",
-            "url": "https://www.globalwellnesssummit.com/blog/the-longevity-boom-is-getting-ahead-of-the-science/",
+            "title": "Harvard Publishes First Longevity Report, Bringing the ...",
+            "url": "https://www.globalwellnesssummit.com/blog/harvard-publishes-first-longevity-report-bringing-the-science-to-a-mass-audience/",
             "source": "Global Wellness Summit"
           },
           {
-            "title": "The longevity hype is getting ahead of the science. A ...",
-            "url": "https://www.facebook.com/DavidPerlmutterMd/posts/the-longevity-hype-is-getting-ahead-of-the-science-a-recent-review-examined-whet/1638542447642220/",
-            "source": "Facebook · David Perlmutter, M.D."
+            "title": "$67B Longevity Boom & Big Tech Health ...",
+            "url": "https://www.youtube.com/watch?v=9OU4AebDi0E",
+            "source": "YouTube · Longevity.Technology"
           },
           {
-            "title": "The Longevity Boom: What's Actually Backed by Science (And ...",
-            "url": "https://www.lerevewellness.com/the-longevity-boom-whats-actually-backed-by-science-and-whats-just-good-marketing/",
-            "source": "lerevewellness.com"
-          }
-        ]
-      }
-    },
-    {
-      "title": "Shinya Yamanaka Made Cells Young Again. Can That Reverse Aging?",
-      "url": "https://time.com/collection/longevity-leaders/2026/shinya-yamanaka/",
-      "snippet": "Twenty years after his Nobel-winning discovery, doctors are using Yamanaka's cell-reprogramming breakthrough to treat real patients—and...",
-      "source": "Time Magazine",
-      "date": "Aug 21, 2026",
-      "domain": "Longevity/Sports Medicine",
-      "verification": {
-        "status": "verified",
-        "method": "cross-reference",
-        "checked_at": "2026-12-05T06:50:28.058470+00:00",
-        "independent_sources": [
-          {
-            "title": "Chemically induced reprogramming to reverse cellular aging",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373966/",
-            "source": "National Institutes of Health (NIH) | (.gov)"
-          },
-          {
-            "title": "Can cellular reprogramming reverse aging in cells?",
-            "url": "https://www.facebook.com/gladstoneinstitutes/posts/in-2006-shinya-yamanaka-revealed-something-remarkable-mature-cells-could-be-repr/1660046262794735/",
-            "source": "Facebook · Gladstone Institutes"
-          },
-          {
-            "title": "Yamanaka factors have changed the way scientists think about ...",
-            "url": "https://www.facebook.com/profvalterlongo/posts/yamanaka-factors-have-changed-the-way-scientists-think-about-cellular-aging-and/1660440242112332/",
-            "source": "Facebook · Prof. Valter Longo"
+            "title": "The Biggest Stories in Longevity Medicine — July 2026",
+            "url": "https://www.youtube.com/watch?v=A0xNnGsGAJg&vl=en-US",
+            "source": "YouTube · Matt Kaeberlein"
           }
         ]
       }
