@@ -1,51 +1,42 @@
 {
-  "generated_at": "2026-12-07T07:07:25.095278+00:00",
+  "generated_at": "2026-12-09T10:28:03.942786+00:00",
   "total_topics": 8,
   "topics": [
     {
-      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
-      "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
-      "snippet": "President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world's leading producer of...",
-      "source": "The New York Times",
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+      "snippet": "The Taiex Index tumbled Monday after Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with the US law.",
+      "source": "Bloomberg.com",
       "date": "2 days ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
-      "url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
-      "snippet": "PHOENIX, Dec 4 (Reuters) - Taiwanese chipmaker TSMC (2330.TW) , opens new tab will invest an additional $100 ​billion in the US,...",
-      "source": "Reuters",
-      "date": "2 days ago",
-      "domain": "Semiconductor/Taiwan Stock Supply Chain",
-      "query": "Taiwan semiconductor supply chain news today"
-    },
-    {
-      "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
-      "snippet": "Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny...",
-      "source": "Bloomberg",
+      "title": "Commentary: AI data center demand squeezes automotive chips, but TSMC remains industry's hidden anchor",
+      "url": "https://www.digitimes.com/news/a20261208PD221/tsmc-automotive-chips-data-center-demand.html",
+      "snippet": "As the global build-out of AI data centers triggers a new warning of automotive semiconductor supply-chain disruptions, TSMC has emerged as...",
+      "source": "digitimes",
       "date": "1 day ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "TSMC Reportedly Slashes Advanced 1-nanometer Chip Development Timeline From 28 Months To 22 Months By Reworking How It Develops Advanced Processes",
-      "url": "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/",
-      "snippet": "The Taiwan Semiconductor Manufacturing Company (TSMC) has managed to reduce its development timeline for the next-generation 1-nanometer...",
-      "source": "Wccftech",
-      "date": "2 days ago",
+      "title": "TSMC Adds $100B to Expand US Semiconductor Manufacturing Hub",
+      "url": "https://www.thomasnet.com/insights/tsmc-expands-arizona-semiconductor-manufacturing-hub/",
+      "snippet": "Taiwan Semiconductor Manufacturing Company has broken ground on a fifth fabrication plant in Phoenix, Arizona, marking a major expansion of...",
+      "source": "Thomasnet",
+      "date": "1 day ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "A New Beauty Standard: Best Breakthrough Brands",
-      "url": "https://beautymatter.com/articles/a-new-beauty-standard-best-breakthrough-brands",
-      "snippet": "Meet the 2026 BeautyMatter Awards Best Breakthrough Beauty Brand finalists: Fulton & Roark, Hairification, INSTYTUTUM, Nakery Beauty,...",
-      "source": "BeautyMatter",
-      "date": "12 hours ago",
-      "domain": "Longevity/Sports Medicine",
-      "query": "longevity science breakthrough 2026"
+      "title": "TAIEX plunges 2,077.18 points",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/08/2003869051",
+      "snippet": "The TAIEX plunged 2077.18 points yesterday, marking the fourth-largest point decline on record, as Nvidia Corp's disclosure of material...",
+      "source": "Taipei Times",
+      "date": "1 day ago",
+      "domain": "Semiconductor/Taiwan Stock Supply Chain",
+      "query": "Taiwan semiconductor supply chain news today"
     },
     {
       "title": "Rejuvenation breakthrough: Scientists reverse 60 years of aging in human cells",
@@ -62,6 +53,15 @@
       "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
       "source": "Al Jazeera",
       "date": "Sep 27, 2026",
+      "domain": "Longevity/Sports Medicine",
+      "query": "longevity science breakthrough 2026"
+    },
+    {
+      "title": "Shinya Yamanaka Made Cells Young Again. Can That Reverse Aging?",
+      "url": "https://time.com/collection/longevity-leaders/2026/shinya-yamanaka/",
+      "snippet": "Twenty years after his Nobel-winning discovery, doctors are using Yamanaka's cell-reprogramming breakthrough to treat real patients—and...",
+      "source": "Time Magazine",
+      "date": "Aug 21, 2026",
       "domain": "Longevity/Sports Medicine",
       "query": "longevity science breakthrough 2026"
     },

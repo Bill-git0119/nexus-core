@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T07:07:26.442875+00:00",
+  "generated_at": "2026-12-09T10:28:05.853010+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
-    "verified": 1,
-    "discarded": 7
+    "verified": 2,
+    "discarded": 6
   },
   "verified_topics": [
     {
@@ -17,22 +17,52 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-07T07:07:26.442751+00:00",
+        "checked_at": "2026-12-09T10:28:05.175702+00:00",
         "independent_sources": [
           {
-            "title": "Harvard Publishes First Longevity Report, Bringing the ...",
-            "url": "https://www.globalwellnesssummit.com/blog/harvard-publishes-first-longevity-report-bringing-the-science-to-a-mass-audience/",
+            "title": "The longevity boom is getting ahead of the science",
+            "url": "https://www.globalwellnesssummit.com/blog/the-longevity-boom-is-getting-ahead-of-the-science/",
             "source": "Global Wellness Summit"
           },
           {
-            "title": "$67B Longevity Boom & Big Tech Health ...",
-            "url": "https://www.youtube.com/watch?v=9OU4AebDi0E",
-            "source": "YouTube · Longevity.Technology"
+            "title": "Debunking Hype in Longevity Biotech | Omar Shabana ...",
+            "url": "https://www.linkedin.com/posts/omarshabana_the-longevity-boom-is-getting-ahead-of-the-activity-7510283446628331520-a-hI",
+            "source": "LinkedIn · Omar Shabana"
           },
           {
-            "title": "The Biggest Stories in Longevity Medicine — July 2026",
-            "url": "https://www.youtube.com/watch?v=A0xNnGsGAJg&vl=en-US",
-            "source": "YouTube · Matt Kaeberlein"
+            "title": "Bridging expectations and science: a roadmap for the future of ...",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12213962/",
+            "source": "National Institutes of Health (NIH) | (.gov)"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Shinya Yamanaka Made Cells Young Again. Can That Reverse Aging?",
+      "url": "https://time.com/collection/longevity-leaders/2026/shinya-yamanaka/",
+      "snippet": "Twenty years after his Nobel-winning discovery, doctors are using Yamanaka's cell-reprogramming breakthrough to treat real patients—and...",
+      "source": "Time Magazine",
+      "date": "Aug 21, 2026",
+      "domain": "Longevity/Sports Medicine",
+      "verification": {
+        "status": "verified",
+        "method": "cross-reference",
+        "checked_at": "2026-12-09T10:28:05.852933+00:00",
+        "independent_sources": [
+          {
+            "title": "Chemically induced reprogramming to reverse cellular aging",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373966/",
+            "source": "National Institutes of Health (NIH) | (.gov)"
+          },
+          {
+            "title": "Can cellular reprogramming reverse aging in cells?",
+            "url": "https://www.facebook.com/gladstoneinstitutes/posts/in-2006-shinya-yamanaka-revealed-something-remarkable-mature-cells-could-be-repr/1660046262794735/",
+            "source": "Facebook · Gladstone Institutes"
+          },
+          {
+            "title": "Verge of the Fountain of Youth - Medical Discovery News",
+            "url": "https://www.utmb.edu/mdnews/welcome/episode/verge-of-the-fountain-of-youth",
+            "source": "The University of Texas Medical Branch - UTMB"
           }
         ]
       }
