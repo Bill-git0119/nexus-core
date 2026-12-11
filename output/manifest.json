@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T10:28:05.856107+00:00",
+  "generated_at": "2026-12-11T14:17:20.766649+00:00",
   "source": "/home/runner/work/nexus-core/nexus-core/data/verified_data.json",
-  "total_articles": 2,
+  "total_articles": 3,
   "affiliate_links_loaded": 16,
   "outputs": {
     "notion_dir": "output/notion",
@@ -26,6 +26,16 @@
       "date": "Aug 21, 2026",
       "notion_file": "output/notion/shinya-yamanaka-made-cells-young-again-can-that-reverse-agin.md",
       "ghpages_file": "output/ghpages/shinya-yamanaka-made-cells-young-again-can-that-reverse-agin.html",
+      "citations_count": 3
+    },
+    {
+      "slug": "weekly丨advancing-ai-drug-discovery-longevity-science-insilic",
+      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
+      "domain": "Longevity/Sports Medicine",
+      "domain_zh": "長壽科學／運動醫學",
+      "date": "Sep 30, 2026",
+      "notion_file": "output/notion/weekly丨advancing-ai-drug-discovery-longevity-science-insilic.md",
+      "ghpages_file": "output/ghpages/weekly丨advancing-ai-drug-discovery-longevity-science-insilic.html",
       "citations_count": 3
     }
   ]

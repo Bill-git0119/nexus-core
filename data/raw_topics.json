@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-09T10:28:03.942786+00:00",
+  "generated_at": "2026-12-11T14:17:12.774955+00:00",
   "total_topics": 8,
   "topics": [
     {
-      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
-      "snippet": "The Taiex Index tumbled Monday after Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with the US law.",
-      "source": "Bloomberg.com",
-      "date": "2 days ago",
-      "domain": "Semiconductor/Taiwan Stock Supply Chain",
-      "query": "Taiwan semiconductor supply chain news today"
-    },
-    {
-      "title": "Commentary: AI data center demand squeezes automotive chips, but TSMC remains industry's hidden anchor",
-      "url": "https://www.digitimes.com/news/a20261208PD221/tsmc-automotive-chips-data-center-demand.html",
-      "snippet": "As the global build-out of AI data centers triggers a new warning of automotive semiconductor supply-chain disruptions, TSMC has emerged as...",
-      "source": "digitimes",
+      "title": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+      "snippet": "Nvidia Corp. warned in a delayed regulatory filing that it's facing the prospect of “material” fines tied to a single unidentified customer,...",
+      "source": "Bloomberg",
       "date": "1 day ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "TSMC Adds $100B to Expand US Semiconductor Manufacturing Hub",
-      "url": "https://www.thomasnet.com/insights/tsmc-expands-arizona-semiconductor-manufacturing-hub/",
-      "snippet": "Taiwan Semiconductor Manufacturing Company has broken ground on a fifth fabrication plant in Phoenix, Arizona, marking a major expansion of...",
-      "source": "Thomasnet",
-      "date": "1 day ago",
+      "title": "Taiwan Semiconductor's November sales show AI spending continues, Wedbush says (TSM:NYSE)",
+      "url": "https://seekingalpha.com/news/4681578-taiwan-semiconductors-november-sales-show-ai-spending-continues-wedbush-says",
+      "snippet": "Taiwan Semiconductor (TSM) reported a 64% year-over-year increase in November sales earlier this week, which Wedbush Securities said shows...",
+      "source": "Seeking Alpha",
+      "date": "2 hours ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "TAIEX plunges 2,077.18 points",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/08/2003869051",
-      "snippet": "The TAIEX plunged 2077.18 points yesterday, marking the fourth-largest point decline on record, as Nvidia Corp's disclosure of material...",
+      "title": "Taiwan Semiconductor Manufacturing (NYSE:TSM) Puts 1,536 Core HPC Chip Into Production",
+      "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-nyse-tsm-171215292.html",
+      "snippet": "Taiwan Semiconductor Manufacturing (NYSE:TSM) is producing Inspire Semiconductor's Thunderbird \"Supercomputer on a Chip\" using its foundry...",
+      "source": "Yahoo Finance",
+      "date": "21 hours ago",
+      "domain": "Semiconductor/Taiwan Stock Supply Chain",
+      "query": "Taiwan semiconductor supply chain news today"
+    },
+    {
+      "title": "TSMC to keep core operations in Taiwan",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/11/2003869242",
+      "snippet": "Taiwan Semiconductor Manufacturing Co's (TSMC, 台積電) core operations would remain in Taiwan, even as the company expands its manufacturing...",
       "source": "Taipei Times",
-      "date": "1 day ago",
+      "date": "22 hours ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
@@ -66,11 +66,11 @@
       "query": "longevity science breakthrough 2026"
     },
     {
-      "title": "Longevity Science Is Overhyped. But This Research Really Could Change Humanity.",
-      "url": "https://www.nytimes.com/2026/04/27/magazine/cell-rejuventation-biotech-longevity-research-altos-labs.html",
-      "snippet": "A new therapy has the potential to cure hundreds of diseases — and even reverse aging.",
-      "source": "The New York Times",
-      "date": "May 1, 2026",
+      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
+      "url": "https://www.eurekalert.org/news-releases/1146037",
+      "snippet": "He will join a panel discussion titled \"The Machines Curing Us\" on October 6 from 2:00 PM to 2:30 PM at the T3 Frontier stage at the ADNEC...",
+      "source": "EurekAlert!",
+      "date": "Sep 30, 2026",
       "domain": "Longevity/Sports Medicine",
       "query": "longevity science breakthrough 2026"
     }

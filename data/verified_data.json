@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T10:28:05.853010+00:00",
+  "generated_at": "2026-12-11T14:17:20.762832+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
-    "verified": 2,
-    "discarded": 6
+    "verified": 3,
+    "discarded": 5
   },
   "verified_topics": [
     {
@@ -17,22 +17,22 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-09T10:28:05.175702+00:00",
+        "checked_at": "2026-12-11T14:17:18.666987+00:00",
         "independent_sources": [
           {
-            "title": "The longevity boom is getting ahead of the science",
-            "url": "https://www.globalwellnesssummit.com/blog/the-longevity-boom-is-getting-ahead-of-the-science/",
-            "source": "Global Wellness Summit"
+            "title": "Some Recent Developments In the Science of Longevity",
+            "url": "https://www.happi.com/some-recent-developments-in-the-science-of-longevity/",
+            "source": "Happi | Household And Personal Products Industry"
           },
           {
-            "title": "Debunking Hype in Longevity Biotech | Omar Shabana ...",
-            "url": "https://www.linkedin.com/posts/omarshabana_the-longevity-boom-is-getting-ahead-of-the-activity-7510283446628331520-a-hI",
-            "source": "LinkedIn · Omar Shabana"
+            "title": "Longevity Science Foundation's Post",
+            "url": "https://www.linkedin.com/posts/longevity-science-foundation_the-longevity-industry-is-expanding-fast-activity-7525960968925986816-xQ6C",
+            "source": "LinkedIn · Longevity Science Foundation"
           },
           {
-            "title": "Bridging expectations and science: a roadmap for the future of ...",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12213962/",
-            "source": "National Institutes of Health (NIH) | (.gov)"
+            "title": "How the Longevity Movement is Making Us Rethink Aging",
+            "url": "https://medium.com/@nextconf/delaying-the-end-how-the-longevity-movement-is-making-us-rethink-aging-b51ce947b640",
+            "source": "Medium · NEXT Network"
           }
         ]
       }
@@ -47,22 +47,52 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-09T10:28:05.852933+00:00",
+        "checked_at": "2026-12-11T14:17:19.810490+00:00",
         "independent_sources": [
           {
-            "title": "Chemically induced reprogramming to reverse cellular aging",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373966/",
-            "source": "National Institutes of Health (NIH) | (.gov)"
+            "title": "What if we could partially reset cellular aging and change how ...",
+            "url": "https://www.instagram.com/reel/DedJ5YNMd9n/",
+            "source": "Instagram · iamrichhandley"
           },
           {
-            "title": "Can cellular reprogramming reverse aging in cells?",
-            "url": "https://www.facebook.com/gladstoneinstitutes/posts/in-2006-shinya-yamanaka-revealed-something-remarkable-mature-cells-could-be-repr/1660046262794735/",
-            "source": "Facebook · Gladstone Institutes"
+            "title": "Scientists Make Skin Cells 30 Years Younger",
+            "url": "https://nicenews.com/science/scientists-make-skin-cells-younger/",
+            "source": "Nice News"
           },
           {
-            "title": "Verge of the Fountain of Youth - Medical Discovery News",
-            "url": "https://www.utmb.edu/mdnews/welcome/episode/verge-of-the-fountain-of-youth",
-            "source": "The University of Texas Medical Branch - UTMB"
+            "title": "Can Stem Cells Extend Life? Nobel Laureate Shinya ...",
+            "url": "https://www.reddit.com/r/longevity/comments/1ggmpo7/can_stem_cells_extend_life_nobel_laureate_shinya/",
+            "source": "Reddit · r/longevity"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
+      "url": "https://www.eurekalert.org/news-releases/1146037",
+      "snippet": "He will join a panel discussion titled \"The Machines Curing Us\" on October 6 from 2:00 PM to 2:30 PM at the T3 Frontier stage at the ADNEC...",
+      "source": "EurekAlert!",
+      "date": "Sep 30, 2026",
+      "domain": "Longevity/Sports Medicine",
+      "verification": {
+        "status": "verified",
+        "method": "cross-reference",
+        "checked_at": "2026-12-11T14:17:20.762810+00:00",
+        "independent_sources": [
+          {
+            "title": "Highlights by Insilico Medicine (@InSilicoMeds) ...",
+            "url": "https://x.com/InSilicoMeds/highlights",
+            "source": "X"
+          },
+          {
+            "title": "Hear from Dr. Alex Aliper, Co-Founder & President, Insilico ...",
+            "url": "https://www.instagram.com/p/DRg0iG2E6eR/",
+            "source": "Instagram · revivemeexpo"
+          },
+          {
+            "title": "Insilico Medicine: Let AI Discover Drugs *For Us*",
+            "url": "https://www.diamandis.com/blog/insilico-medicine-let-ai-discover-drugs-for-us",
+            "source": "Diamandis"
           }
         ]
       }
