@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:17:20.762832+00:00",
+  "generated_at": "2026-12-13T12:29:13.807304+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
@@ -8,31 +8,31 @@
   },
   "verified_topics": [
     {
-      "title": "The longevity boom is getting ahead of the science",
-      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
-      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
-      "source": "Al Jazeera",
-      "date": "Sep 27, 2026",
-      "domain": "Longevity/Sports Medicine",
+      "title": "When Everyone Wants to Replicate Taiwan: The Semiconductor Supply Chain Enters the Age of Localization",
+      "url": "https://tspasemiconductor.substack.com/p/when-everyone-wants-to-replicate",
+      "snippet": "Original Article By SemiVision Reserach [Reading time: 10 mins]",
+      "source": "semivision",
+      "date": "Sep 24, 2026",
+      "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-11T14:17:18.666987+00:00",
+        "checked_at": "2026-12-13T12:29:10.704489+00:00",
         "independent_sources": [
           {
-            "title": "Some Recent Developments In the Science of Longevity",
-            "url": "https://www.happi.com/some-recent-developments-in-the-science-of-longevity/",
-            "source": "Happi | Household And Personal Products Industry"
+            "title": "SemiVision's Post",
+            "url": "https://www.linkedin.com/posts/semivision_when-everyone-wants-to-replicate-taiwan-activity-7508838216469409792-K4Rz",
+            "source": "LinkedIn · SemiVision"
           },
           {
-            "title": "Longevity Science Foundation's Post",
-            "url": "https://www.linkedin.com/posts/longevity-science-foundation_the-longevity-industry-is-expanding-fast-activity-7525960968925986816-xQ6C",
-            "source": "LinkedIn · Longevity Science Foundation"
+            "title": "Semiconductors power everything from AI to smartphones ...",
+            "url": "https://www.facebook.com/bloombergbusiness/videos/semiconductors-power-everything-from-ai-to-smartphones-but-making-them-is-a-comp/3514811421991722/",
+            "source": "Facebook · Bloomberg"
           },
           {
-            "title": "How the Longevity Movement is Making Us Rethink Aging",
-            "url": "https://medium.com/@nextconf/delaying-the-end-how-the-longevity-movement-is-making-us-rethink-aging-b51ce947b640",
-            "source": "Medium · NEXT Network"
+            "title": "The US wants to build its own version of Taiwan's chip industry ...",
+            "url": "https://www.instagram.com/reel/Dgx6uERMHPU/",
+            "source": "Instagram · cnn"
           }
         ]
       }
@@ -47,52 +47,52 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-11T14:17:19.810490+00:00",
+        "checked_at": "2026-12-13T12:29:12.851491+00:00",
         "independent_sources": [
           {
-            "title": "What if we could partially reset cellular aging and change how ...",
-            "url": "https://www.instagram.com/reel/DedJ5YNMd9n/",
-            "source": "Instagram · iamrichhandley"
+            "title": "Shinya Yamanaka Made Cells Young Again. Can That ...",
+            "url": "https://healthspanaction.org/shinya-yamanaka-made-cells-young-again-can-that-reverse-aging/",
+            "source": "Healthspan Action Coalition"
           },
           {
-            "title": "Scientists Make Skin Cells 30 Years Younger",
-            "url": "https://nicenews.com/science/scientists-make-skin-cells-younger/",
-            "source": "Nice News"
+            "title": "Koji Tanabe's Post",
+            "url": "https://www.linkedin.com/posts/koji-tanabe-b73932297_shinya-yamanaka-made-cells-young-again-can-activity-7498189220922990593-tjx6",
+            "source": "LinkedIn · Koji Tanabe"
           },
           {
-            "title": "Can Stem Cells Extend Life? Nobel Laureate Shinya ...",
-            "url": "https://www.reddit.com/r/longevity/comments/1ggmpo7/can_stem_cells_extend_life_nobel_laureate_shinya/",
-            "source": "Reddit · r/longevity"
+            "title": "Shinya Yamanaka Made Cells Young Again. Can That ...",
+            "url": "https://www.yahoo.com/news/science/articles/shinya-yamanaka-made-cells-young-130110013.html",
+            "source": "Yahoo"
           }
         ]
       }
     },
     {
-      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
-      "url": "https://www.eurekalert.org/news-releases/1146037",
-      "snippet": "He will join a panel discussion titled \"The Machines Curing Us\" on October 6 from 2:00 PM to 2:30 PM at the T3 Frontier stage at the ADNEC...",
-      "source": "EurekAlert!",
-      "date": "Sep 30, 2026",
+      "title": "The longevity boom is getting ahead of the science",
+      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
+      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
+      "source": "Al Jazeera",
+      "date": "Sep 27, 2026",
       "domain": "Longevity/Sports Medicine",
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-11T14:17:20.762810+00:00",
+        "checked_at": "2026-12-13T12:29:13.807225+00:00",
         "independent_sources": [
           {
-            "title": "Highlights by Insilico Medicine (@InSilicoMeds) ...",
-            "url": "https://x.com/InSilicoMeds/highlights",
-            "source": "X"
+            "title": "The longevity boom is getting ahead of the science",
+            "url": "https://www.globalwellnesssummit.com/blog/the-longevity-boom-is-getting-ahead-of-the-science/",
+            "source": "Global Wellness Summit"
           },
           {
-            "title": "Hear from Dr. Alex Aliper, Co-Founder & President, Insilico ...",
-            "url": "https://www.instagram.com/p/DRg0iG2E6eR/",
-            "source": "Instagram · revivemeexpo"
+            "title": "The longevity boom is getting ahead of the science",
+            "url": "https://www.instagram.com/p/DdzAty3mksc/",
+            "source": "Instagram · umlegacypress"
           },
           {
-            "title": "Insilico Medicine: Let AI Discover Drugs *For Us*",
-            "url": "https://www.diamandis.com/blog/insilico-medicine-let-ai-discover-drugs-for-us",
-            "source": "Diamandis"
+            "title": "Bridging expectations and science: a roadmap for the future of ...",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12213962/",
+            "source": "National Institutes of Health (NIH) | (.gov)"
           }
         ]
       }

@@ -43,9 +43,9 @@ Twenty years after his Nobel-winning discovery, doctors are using Yamanaka's cel
 ### 參考來源
 
 - 原始來源：[Time Magazine](https://time.com/collection/longevity-leaders/2026/shinya-yamanaka/)
-- 佐證來源：[What if we could partially reset cellular aging and change how ...](https://www.instagram.com/reel/DedJ5YNMd9n/)
-- 佐證來源：[Scientists Make Skin Cells 30 Years Younger](https://nicenews.com/science/scientists-make-skin-cells-younger/)
-- 佐證來源：[Can Stem Cells Extend Life? Nobel Laureate Shinya ...](https://www.reddit.com/r/longevity/comments/1ggmpo7/can_stem_cells_extend_life_nobel_laureate_shinya/)
+- 佐證來源：[Shinya Yamanaka Made Cells Young Again. Can That ...](https://healthspanaction.org/shinya-yamanaka-made-cells-young-again-can-that-reverse-aging/)
+- 佐證來源：[Koji Tanabe's Post](https://www.linkedin.com/posts/koji-tanabe-b73932297_shinya-yamanaka-made-cells-young-again-can-activity-7498189220922990593-tjx6)
+- 佐證來源：[Shinya Yamanaka Made Cells Young Again. Can That ...](https://www.yahoo.com/news/science/articles/shinya-yamanaka-made-cells-young-130110013.html)
 
 ### 相關資源
 
@@ -61,7 +61,7 @@ Twenty years after his Nobel-winning discovery, doctors are using Yamanaka's cel
 ---
 
 *本文由 Nexus System 自動產生，所有資料均經過驗證，符合零幻覺政策。*
-*產生時間：2026-12-11 14:17 UTC*
+*產生時間：2026-12-13 12:29 UTC*
 
 
 > ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：LongevityLab, SportsMedHub, HealthPro）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。

@@ -45,7 +45,7 @@ Original Article By SemiVision Reserach [Reading time: 10 mins]
 - 原始來源：[semivision](https://tspasemiconductor.substack.com/p/when-everyone-wants-to-replicate)
 - 佐證來源：[SemiVision's Post](https://www.linkedin.com/posts/semivision_when-everyone-wants-to-replicate-taiwan-activity-7508838216469409792-K4Rz)
 - 佐證來源：[Semiconductors power everything from AI to smartphones ...](https://www.facebook.com/bloombergbusiness/videos/semiconductors-power-everything-from-ai-to-smartphones-but-making-them-is-a-comp/3514811421991722/)
-- 佐證來源：[The Semiconductor Supply Chain Enters the Age of Localization](https://zerograv.com.tw/news/show.php?id=95863)
+- 佐證來源：[The US wants to build its own version of Taiwan's chip industry ...](https://www.instagram.com/reel/Dgx6uERMHPU/)
 
 ### 相關資源
 
@@ -65,7 +65,7 @@ Original Article By SemiVision Reserach [Reading time: 10 mins]
 ---
 
 *本文由 Nexus System 自動產生，所有資料均經過驗證，符合零幻覺政策。*
-*產生時間：2026-12-04 00:27 UTC*
+*產生時間：2026-12-13 12:29 UTC*
 
 
-> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：SupplyVue, ChipInsider, ExampleBroker, XPG）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。
+> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：XPG, ExampleBroker, SupplyVue, ChipInsider）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。

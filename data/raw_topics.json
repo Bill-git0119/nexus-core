@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-11T14:17:12.774955+00:00",
+  "generated_at": "2026-12-13T12:29:09.828666+00:00",
   "total_topics": 8,
   "topics": [
     {
-      "title": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
-      "snippet": "Nvidia Corp. warned in a delayed regulatory filing that it's facing the prospect of “material” fines tied to a single unidentified customer,...",
-      "source": "Bloomberg",
-      "date": "1 day ago",
+      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
+      "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "snippet": "President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world's leading producer of...",
+      "source": "The New York Times",
+      "date": "1 week ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "Taiwan Semiconductor's November sales show AI spending continues, Wedbush says (TSM:NYSE)",
-      "url": "https://seekingalpha.com/news/4681578-taiwan-semiconductors-november-sales-show-ai-spending-continues-wedbush-says",
-      "snippet": "Taiwan Semiconductor (TSM) reported a 64% year-over-year increase in November sales earlier this week, which Wedbush Securities said shows...",
-      "source": "Seeking Alpha",
-      "date": "2 hours ago",
+      "title": "High AIoT Quality Strengthens Taiwan Semiconductor Supply Chains and Competitive Advantage",
+      "url": "https://bioengineer.org/high-aiot-quality-strengthens-taiwan-semiconductor-supply-chains-and-competitive-advantage/",
+      "snippet": "A new structural equation modeling study examining Taiwan's specialized semiconductor manufacturing sector reveals that the technical...",
+      "source": "Bioengineer.org",
+      "date": "3 weeks ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "Taiwan Semiconductor Manufacturing (NYSE:TSM) Puts 1,536 Core HPC Chip Into Production",
-      "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-nyse-tsm-171215292.html",
-      "snippet": "Taiwan Semiconductor Manufacturing (NYSE:TSM) is producing Inspire Semiconductor's Thunderbird \"Supercomputer on a Chip\" using its foundry...",
-      "source": "Yahoo Finance",
-      "date": "21 hours ago",
+      "title": "When Everyone Wants to Replicate Taiwan: The Semiconductor Supply Chain Enters the Age of Localization",
+      "url": "https://tspasemiconductor.substack.com/p/when-everyone-wants-to-replicate",
+      "snippet": "Original Article By SemiVision Reserach [Reading time: 10 mins]",
+      "source": "semivision",
+      "date": "Sep 24, 2026",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "TSMC to keep core operations in Taiwan",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/11/2003869242",
-      "snippet": "Taiwan Semiconductor Manufacturing Co's (TSMC, 台積電) core operations would remain in Taiwan, even as the company expands its manufacturing...",
-      "source": "Taipei Times",
-      "date": "22 hours ago",
+      "title": "Computer Chips Are the Most Magnificent Things Humanity Has Ever Made",
+      "url": "https://www.newyorker.com/magazine/2026/10/26/computer-chips-are-the-most-magnificent-things-weve-ever-made",
+      "snippet": "They power our phones, cars, dishwashers—and the A.I. systems that prop up the economy. They're also at the heart of fierce geopolitical...",
+      "source": "The New Yorker",
+      "date": "1 month ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
@@ -48,15 +48,6 @@
       "query": "longevity science breakthrough 2026"
     },
     {
-      "title": "The longevity boom is getting ahead of the science",
-      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
-      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
-      "source": "Al Jazeera",
-      "date": "Sep 27, 2026",
-      "domain": "Longevity/Sports Medicine",
-      "query": "longevity science breakthrough 2026"
-    },
-    {
       "title": "Shinya Yamanaka Made Cells Young Again. Can That Reverse Aging?",
       "url": "https://time.com/collection/longevity-leaders/2026/shinya-yamanaka/",
       "snippet": "Twenty years after his Nobel-winning discovery, doctors are using Yamanaka's cell-reprogramming breakthrough to treat real patients—and...",
@@ -66,11 +57,20 @@
       "query": "longevity science breakthrough 2026"
     },
     {
-      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
-      "url": "https://www.eurekalert.org/news-releases/1146037",
-      "snippet": "He will join a panel discussion titled \"The Machines Curing Us\" on October 6 from 2:00 PM to 2:30 PM at the T3 Frontier stage at the ADNEC...",
-      "source": "EurekAlert!",
-      "date": "Sep 30, 2026",
+      "title": "The longevity boom is getting ahead of the science",
+      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
+      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
+      "source": "Al Jazeera",
+      "date": "Sep 27, 2026",
+      "domain": "Longevity/Sports Medicine",
+      "query": "longevity science breakthrough 2026"
+    },
+    {
+      "title": "Longevity Science Is Overhyped. But This Research Really Could Change Humanity.",
+      "url": "https://www.nytimes.com/2026/04/27/magazine/cell-rejuventation-biotech-longevity-research-altos-labs.html",
+      "snippet": "A new therapy has the potential to cure hundreds of diseases — and even reverse aging.",
+      "source": "The New York Times",
+      "date": "May 1, 2026",
       "domain": "Longevity/Sports Medicine",
       "query": "longevity science breakthrough 2026"
     }
