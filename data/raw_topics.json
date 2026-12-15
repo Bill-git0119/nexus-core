@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-13T12:29:09.828666+00:00",
+  "generated_at": "2026-12-15T18:59:30.598477+00:00",
   "total_topics": 8,
   "topics": [
     {
-      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
-      "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
-      "snippet": "President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world's leading producer of...",
-      "source": "The New York Times",
-      "date": "1 week ago",
+      "title": "Taiwan Semiconductor (TSM) Posted a Record November. Here’s the Catch.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-tsm-posted-record-141548072.html",
+      "snippet": "We just published a list of the 10 Major Stocks to Buy According to Hedge Funds and Taiwan Semiconductor Manufacturing Company Limited...",
+      "source": "Yahoo Finance",
+      "date": "5 hours ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "High AIoT Quality Strengthens Taiwan Semiconductor Supply Chains and Competitive Advantage",
-      "url": "https://bioengineer.org/high-aiot-quality-strengthens-taiwan-semiconductor-supply-chains-and-competitive-advantage/",
-      "snippet": "A new structural equation modeling study examining Taiwan's specialized semiconductor manufacturing sector reveals that the technical...",
-      "source": "Bioengineer.org",
-      "date": "3 weeks ago",
+      "title": "Sell TSMC: Shareholder Returns Devoured By Never-Ending Capex (NYSE:TSM)",
+      "url": "https://seekingalpha.com/article/4977849-sell-tsmc-shareholder-returns-devoured-by-never-ending-capex",
+      "snippet": "Taiwan Semiconductor Manufacturing Company looks overvalued at $1.7 trillion; normalized earnings support a valuation of no more than $600...",
+      "source": "Seeking Alpha",
+      "date": "13 hours ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "When Everyone Wants to Replicate Taiwan: The Semiconductor Supply Chain Enters the Age of Localization",
-      "url": "https://tspasemiconductor.substack.com/p/when-everyone-wants-to-replicate",
-      "snippet": "Original Article By SemiVision Reserach [Reading time: 10 mins]",
-      "source": "semivision",
-      "date": "Sep 24, 2026",
+      "title": "U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes — rules hit Intel's overseas fabs and TSMC A16 customers",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers",
+      "snippet": "Hits Intel, other American chip designers with overseas design subsidiaries hard.",
+      "source": "Tom's Hardware",
+      "date": "1 day ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "Computer Chips Are the Most Magnificent Things Humanity Has Ever Made",
-      "url": "https://www.newyorker.com/magazine/2026/10/26/computer-chips-are-the-most-magnificent-things-weve-ever-made",
-      "snippet": "They power our phones, cars, dishwashers—and the A.I. systems that prop up the economy. They're also at the heart of fierce geopolitical...",
-      "source": "The New Yorker",
-      "date": "1 month ago",
+      "title": "Vice premier discusses US tariffs, chips",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869416",
+      "snippet": "The Taiwan-US tariff deal has helped avert a crisis and strengthened Taiwan's role in global supply chains, Vice Premier Cheng Li-chiun...",
+      "source": "Taipei Times",
+      "date": "2 days ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
@@ -57,20 +57,20 @@
       "query": "longevity science breakthrough 2026"
     },
     {
-      "title": "The longevity boom is getting ahead of the science",
-      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
-      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
-      "source": "Al Jazeera",
-      "date": "Sep 27, 2026",
-      "domain": "Longevity/Sports Medicine",
-      "query": "longevity science breakthrough 2026"
-    },
-    {
       "title": "Longevity Science Is Overhyped. But This Research Really Could Change Humanity.",
       "url": "https://www.nytimes.com/2026/04/27/magazine/cell-rejuventation-biotech-longevity-research-altos-labs.html",
       "snippet": "A new therapy has the potential to cure hundreds of diseases — and even reverse aging.",
       "source": "The New York Times",
       "date": "May 1, 2026",
+      "domain": "Longevity/Sports Medicine",
+      "query": "longevity science breakthrough 2026"
+    },
+    {
+      "title": "The longevity boom is getting ahead of the science",
+      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
+      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
+      "source": "Al Jazeera",
+      "date": "Sep 27, 2026",
       "domain": "Longevity/Sports Medicine",
       "query": "longevity science breakthrough 2026"
     }

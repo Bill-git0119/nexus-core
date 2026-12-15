@@ -1,42 +1,12 @@
 {
-  "generated_at": "2026-12-13T12:29:13.807304+00:00",
+  "generated_at": "2026-12-15T18:59:32.796778+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
-    "verified": 3,
-    "discarded": 5
+    "verified": 2,
+    "discarded": 6
   },
   "verified_topics": [
-    {
-      "title": "When Everyone Wants to Replicate Taiwan: The Semiconductor Supply Chain Enters the Age of Localization",
-      "url": "https://tspasemiconductor.substack.com/p/when-everyone-wants-to-replicate",
-      "snippet": "Original Article By SemiVision Reserach [Reading time: 10 mins]",
-      "source": "semivision",
-      "date": "Sep 24, 2026",
-      "domain": "Semiconductor/Taiwan Stock Supply Chain",
-      "verification": {
-        "status": "verified",
-        "method": "cross-reference",
-        "checked_at": "2026-12-13T12:29:10.704489+00:00",
-        "independent_sources": [
-          {
-            "title": "SemiVision's Post",
-            "url": "https://www.linkedin.com/posts/semivision_when-everyone-wants-to-replicate-taiwan-activity-7508838216469409792-K4Rz",
-            "source": "LinkedIn · SemiVision"
-          },
-          {
-            "title": "Semiconductors power everything from AI to smartphones ...",
-            "url": "https://www.facebook.com/bloombergbusiness/videos/semiconductors-power-everything-from-ai-to-smartphones-but-making-them-is-a-comp/3514811421991722/",
-            "source": "Facebook · Bloomberg"
-          },
-          {
-            "title": "The US wants to build its own version of Taiwan's chip industry ...",
-            "url": "https://www.instagram.com/reel/Dgx6uERMHPU/",
-            "source": "Instagram · cnn"
-          }
-        ]
-      }
-    },
     {
       "title": "Shinya Yamanaka Made Cells Young Again. Can That Reverse Aging?",
       "url": "https://time.com/collection/longevity-leaders/2026/shinya-yamanaka/",
@@ -47,22 +17,22 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-13T12:29:12.851491+00:00",
+        "checked_at": "2026-12-15T18:59:31.706468+00:00",
         "independent_sources": [
           {
-            "title": "Shinya Yamanaka Made Cells Young Again. Can That ...",
-            "url": "https://healthspanaction.org/shinya-yamanaka-made-cells-young-again-can-that-reverse-aging/",
-            "source": "Healthspan Action Coalition"
+            "title": "Chemically induced reprogramming to reverse cellular aging",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373966/",
+            "source": "National Institutes of Health (NIH) | (.gov)"
           },
           {
-            "title": "Koji Tanabe's Post",
-            "url": "https://www.linkedin.com/posts/koji-tanabe-b73932297_shinya-yamanaka-made-cells-young-again-can-activity-7498189220922990593-tjx6",
-            "source": "LinkedIn · Koji Tanabe"
+            "title": "Verge of the Fountain of Youth - Medical Discovery News",
+            "url": "https://www.utmb.edu/mdnews/welcome/episode/verge-of-the-fountain-of-youth",
+            "source": "The University of Texas Medical Branch - UTMB"
           },
           {
-            "title": "Shinya Yamanaka Made Cells Young Again. Can That ...",
-            "url": "https://www.yahoo.com/news/science/articles/shinya-yamanaka-made-cells-young-130110013.html",
-            "source": "Yahoo"
+            "title": "Turning Back the Clock",
+            "url": "https://www.gene.com/stories/turning-back-the-clock",
+            "source": "Genentech"
           }
         ]
       }
@@ -77,7 +47,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-13T12:29:13.807225+00:00",
+        "checked_at": "2026-12-15T18:59:32.796753+00:00",
         "independent_sources": [
           {
             "title": "The longevity boom is getting ahead of the science",
