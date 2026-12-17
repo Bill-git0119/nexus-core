@@ -1,12 +1,42 @@
 {
-  "generated_at": "2026-12-15T18:59:32.796778+00:00",
+  "generated_at": "2026-12-17T05:12:19.216333+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
-    "verified": 2,
-    "discarded": 6
+    "verified": 3,
+    "discarded": 5
   },
   "verified_topics": [
+    {
+      "title": "Rejuvenation breakthrough: Scientists reverse 60 years of aging in human cells",
+      "url": "https://www.sciencedaily.com/releases/2026/10/261020085013.htm",
+      "snippet": "Scientists have turned blood cells from an 80-year-old into neural stem cells with a molecular age of less than 20, effectively reversing...",
+      "source": "Science Daily",
+      "date": "Oct 21, 2026",
+      "domain": "Longevity/Sports Medicine",
+      "verification": {
+        "status": "verified",
+        "method": "cross-reference",
+        "checked_at": "2026-12-17T05:12:17.348865+00:00",
+        "independent_sources": [
+          {
+            "title": "NEW STUDY: Discovery of Chemical Means to Reverse ...",
+            "url": "https://www.aging-us.com/news-room/NEW-STUDY-Discovery-of-Chemical-Means-to-Reverse-Aging-and-Restore-Cellular-Function",
+            "source": "Aging-US"
+          },
+          {
+            "title": "Mount Sinai Scientists Reverse Aging in Blood Stem Cells ...",
+            "url": "https://www.mountsinai.org/about/newsroom/2025/mount-sinai-scientists-reverse-aging-in-blood-stem-cells-by-targeting-lysosomal-dysfunction",
+            "source": "Mount Sinai"
+          },
+          {
+            "title": "Scientists Reverse 60 Years of Aging in Human Cells ...",
+            "url": "https://scitechdaily.com/scientists-reverse-60-years-of-aging-in-human-cells-turning-80-year-old-cells-into-20-year-olds/",
+            "source": "SciTechDaily"
+          }
+        ]
+      }
+    },
     {
       "title": "Shinya Yamanaka Made Cells Young Again. Can That Reverse Aging?",
       "url": "https://time.com/collection/longevity-leaders/2026/shinya-yamanaka/",
@@ -17,7 +47,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-15T18:59:31.706468+00:00",
+        "checked_at": "2026-12-17T05:12:18.783837+00:00",
         "independent_sources": [
           {
             "title": "Chemically induced reprogramming to reverse cellular aging",
@@ -25,14 +55,14 @@
             "source": "National Institutes of Health (NIH) | (.gov)"
           },
           {
+            "title": "Two research teams reverse signs of aging in mice",
+            "url": "https://www.science.org/content/article/two-research-teams-reverse-signs-aging-mice",
+            "source": "Science | AAAS"
+          },
+          {
             "title": "Verge of the Fountain of Youth - Medical Discovery News",
             "url": "https://www.utmb.edu/mdnews/welcome/episode/verge-of-the-fountain-of-youth",
             "source": "The University of Texas Medical Branch - UTMB"
-          },
-          {
-            "title": "Turning Back the Clock",
-            "url": "https://www.gene.com/stories/turning-back-the-clock",
-            "source": "Genentech"
           }
         ]
       }
@@ -47,7 +77,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-15T18:59:32.796753+00:00",
+        "checked_at": "2026-12-17T05:12:19.216310+00:00",
         "independent_sources": [
           {
             "title": "The longevity boom is getting ahead of the science",
@@ -55,14 +85,14 @@
             "source": "Global Wellness Summit"
           },
           {
-            "title": "The longevity boom is getting ahead of the science",
-            "url": "https://www.instagram.com/p/DdzAty3mksc/",
-            "source": "Instagram · umlegacypress"
+            "title": "The Longevity Revolution: Hype or for Real?",
+            "url": "https://okayboomer.substack.com/p/the-longevity-revolution-hype-or",
+            "source": "Substack · Risking Old Age in America"
           },
           {
-            "title": "Bridging expectations and science: a roadmap for the future of ...",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12213962/",
-            "source": "National Institutes of Health (NIH) | (.gov)"
+            "title": "Longevity Research You Can Use Today",
+            "url": "https://www.nm.org/healthbeat/medical-advances/science-and-research/longevity-research-you-can-use-today",
+            "source": "Northwestern Medicine"
           }
         ]
       }
