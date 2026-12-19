@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-17T05:12:16.536882+00:00",
+  "generated_at": "2026-12-19T04:30:44.458126+00:00",
   "total_topics": 8,
   "topics": [
-    {
-      "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China",
-      "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
-      "snippet": "State Department officials in Taiwan were sounding alarms six months ago over what they deemed the failure by the Commerce Department to...",
-      "source": "CBS News",
-      "date": "7 hours ago",
-      "domain": "Semiconductor/Taiwan Stock Supply Chain",
-      "query": "Taiwan semiconductor supply chain news today"
-    },
     {
       "title": "TSMC confirms new $22.6 billion factory in Texas",
       "url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/",
       "snippet": "Taiwanese chipmaker TSMC confirmed on Thursday it would spend $22.6 billion ​on a new factory in the US state ‌of Texas that will make...",
       "source": "Reuters",
-      "date": "4 hours ago",
+      "date": "2 days ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-      "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-      "snippet": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to build and operate a new chip fab in Texas.",
-      "source": "CNBC",
-      "date": "6 hours ago",
+      "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-november-revenue-surged-once-152002307.html",
+      "snippet": "Taiwan Semiconductor Manufacturing (NYSE:TSM), popularly known as TSMC, is the world's largest semiconductor foundry.",
+      "source": "Yahoo Finance",
+      "date": "13 hours ago",
+      "domain": "Semiconductor/Taiwan Stock Supply Chain",
+      "query": "Taiwan semiconductor supply chain news today"
+    },
+    {
+      "title": "The path to reshoring semiconductor manufacturing is bumpy",
+      "url": "https://www.marketplace.org/story/2026/12/17/the-path-to-reshoring-semiconductor-manufacturing-is-bumpy",
+      "snippet": "Chip manufacturers Samsung and TSMC have announced new factories, but the U.S has a long road ahead to strengthen the domestic supply chain...",
+      "source": "Marketplace.org",
+      "date": "1 day ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
@@ -34,7 +34,7 @@
       "url": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869605",
       "snippet": "Taiwan Semiconductor Manufacturing Co (TSMC, 台積電) has selected Brazos County in Texas for a new semiconductor manufacturing campus...",
       "source": "Taipei Times",
-      "date": "13 hours ago",
+      "date": "2 days ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },

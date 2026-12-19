@@ -44,7 +44,7 @@ Billions are pouring into anti-ageing biotech, but manipulating ageing has risks
 
 - 原始來源：[Al Jazeera](https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science)
 - 佐證來源：[The longevity boom is getting ahead of the science](https://www.globalwellnesssummit.com/blog/the-longevity-boom-is-getting-ahead-of-the-science/)
-- 佐證來源：[The Longevity Revolution: Hype or for Real?](https://okayboomer.substack.com/p/the-longevity-revolution-hype-or)
+- 佐證來源：[Bridging expectations and science: a roadmap for the future of ...](https://pmc.ncbi.nlm.nih.gov/articles/PMC12213962/)
 - 佐證來源：[Longevity Research You Can Use Today](https://www.nm.org/healthbeat/medical-advances/science-and-research/longevity-research-you-can-use-today)
 
 ### 相關資源
@@ -61,7 +61,7 @@ Billions are pouring into anti-ageing biotech, but manipulating ageing has risks
 ---
 
 *本文由 Nexus System 自動產生，所有資料均經過驗證，符合零幻覺政策。*
-*產生時間：2026-12-17 05:12 UTC*
+*產生時間：2026-12-19 04:30 UTC*
 
 
-> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：LongevityLab, SportsMedHub, HealthPro）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。
+> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：SportsMedHub, LongevityLab, HealthPro）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。
