@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T04:45:43.123937+00:00",
+  "generated_at": "2026-12-23T05:24:04.122452+00:00",
   "total_topics": 8,
   "topics": [
     {
-      "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
-      "snippet": "Taiwan's Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip...",
+      "title": "Mexico Aims to Keep Taiwan Servers From Inflating Its US Trade Surplus",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus",
+      "snippet": "Mexico has approached Taiwanese officials and manufacturers with a proposal to change how shipments of AI chips and other server components...",
       "source": "Bloomberg.com",
-      "date": "1 day ago",
+      "date": "11 hours ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
@@ -16,24 +16,24 @@
       "url": "https://finance.yahoo.com/technology/articles/tsmcs-22-6-billion-texas-153000978.html",
       "snippet": "Interested in Taiwan Semiconductor Manufacturing Company Ltd.? Here are five stocks we like better. Taiwan Semiconductor Manufacturing...",
       "source": "Yahoo Finance",
-      "date": "13 hours ago",
-      "domain": "Semiconductor/Taiwan Stock Supply Chain",
-      "query": "Taiwan semiconductor supply chain news today"
-    },
-    {
-      "title": "DIGITIMES Insight: Apple set to lead adoption of TSMC's Angstrom-era processes from 2028",
-      "url": "https://www.digitimes.com/news/a20261218PD210.html",
-      "snippet": "Apple is likely to lead adoption of Taiwan Semiconductor Manufacturing Co.'s (TSMC) newest processes from 2028 to 2030, according to...",
-      "source": "digitimes",
       "date": "2 days ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "Trump’s ‘Made in China’ chip remarks rattle DPP authorities",
-      "url": "https://www.globaltimes.cn/page/202612/1376604.shtml",
-      "snippet": "Several media outlets on the island of Taiwan appeared gripped by panic on Sunday, splashing headlines that portrayed US President Donald...",
-      "source": "Global Times",
+      "title": "[News] U.S. House Passes Chip Export Bill, Taiwan’s ASIC, AI Server and Foundry Orders Face Potential Shifts",
+      "url": "https://www.trendforce.com/news/2026/12/22/news-u-s-house-passes-chip-export-bill-taiwans-asic-ai-server-and-foundry-orders-face-potential-shifts/",
+      "snippet": "Washington's push to tighten chip export controls could reshuffle orders across Taiwan's technology supply chain, creating both risks and...",
+      "source": "TrendForce",
+      "date": "1 day ago",
+      "domain": "Semiconductor/Taiwan Stock Supply Chain",
+      "query": "Taiwan semiconductor supply chain news today"
+    },
+    {
+      "title": "Reactions to new US chip curbs mixed",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869942",
+      "snippet": "Taiwan pledged to comply with new US export control requirements for semiconductors, including advanced artificial intelligence (AI) chips,...",
+      "source": "Taipei Times",
       "date": "13 hours ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"

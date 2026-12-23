@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:45:45.948024+00:00",
+  "generated_at": "2026-12-23T05:24:07.065698+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
@@ -17,7 +17,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-21T04:45:44.093656+00:00",
+        "checked_at": "2026-12-23T05:24:05.077760+00:00",
         "independent_sources": [
           {
             "title": "Scientists Reverse 60 Years of Cellular Aging",
@@ -47,7 +47,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-21T04:45:45.159077+00:00",
+        "checked_at": "2026-12-23T05:24:06.327119+00:00",
         "independent_sources": [
           {
             "title": "Chemically induced reprogramming to reverse cellular aging",
@@ -77,7 +77,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-21T04:45:45.947999+00:00",
+        "checked_at": "2026-12-23T05:24:07.065675+00:00",
         "independent_sources": [
           {
             "title": "The longevity boom is getting ahead of the science",
@@ -85,14 +85,14 @@
             "source": "Global Wellness Summit"
           },
           {
-            "title": "Longevity Research You Can Use Today",
-            "url": "https://www.nm.org/healthbeat/medical-advances/science-and-research/longevity-research-you-can-use-today",
-            "source": "Northwestern Medicine"
+            "title": "The longevity hype is getting ahead of the science. A ...",
+            "url": "https://www.facebook.com/DavidPerlmutterMd/posts/the-longevity-hype-is-getting-ahead-of-the-science-a-recent-review-examined-whet/1638542447642220/",
+            "source": "Facebook · David Perlmutter, M.D."
           },
           {
-            "title": "The Longevity Revolution: Hype or for Real?",
-            "url": "https://okayboomer.substack.com/p/the-longevity-revolution-hype-or",
-            "source": "Substack · Risking Old Age in America"
+            "title": "Bridging expectations and science: a roadmap for the future of ...",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12213962/",
+            "source": "National Institutes of Health (.gov)"
           }
         ]
       }
