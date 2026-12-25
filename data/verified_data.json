@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:24:07.065698+00:00",
+  "generated_at": "2026-12-25T05:12:31.289518+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
@@ -7,6 +7,36 @@
     "discarded": 5
   },
   "verified_topics": [
+    {
+      "title": "The longevity boom is getting ahead of the science",
+      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
+      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
+      "source": "Al Jazeera",
+      "date": "Sep 27, 2026",
+      "domain": "Longevity/Sports Medicine",
+      "verification": {
+        "status": "verified",
+        "method": "cross-reference",
+        "checked_at": "2026-12-25T05:12:21.554062+00:00",
+        "independent_sources": [
+          {
+            "title": "The longevity boom is getting ahead of the science",
+            "url": "https://www.globalwellnesssummit.com/blog/the-longevity-boom-is-getting-ahead-of-the-science/",
+            "source": "Global Wellness Summit"
+          },
+          {
+            "title": "The longevity boom is getting ahead of the science",
+            "url": "https://www.lsbr.uk/news/the-longevity-boom-is-getting-ahead-of-the-science",
+            "source": "London School of Business and Research (LSBR)"
+          },
+          {
+            "title": "Debunking Hype in Longevity Biotech | Omar Shabana ...",
+            "url": "https://www.linkedin.com/posts/omarshabana_the-longevity-boom-is-getting-ahead-of-the-activity-7510283446628331520-a-hI",
+            "source": "LinkedIn · Omar Shabana"
+          }
+        ]
+      }
+    },
     {
       "title": "Rejuvenation breakthrough: Scientists reverse 60 years of aging in human cells",
       "url": "https://www.sciencedaily.com/releases/2026/10/261020085013.htm",
@@ -17,7 +47,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-23T05:24:05.077760+00:00",
+        "checked_at": "2026-12-25T05:12:25.560754+00:00",
         "independent_sources": [
           {
             "title": "Scientists Reverse 60 Years of Cellular Aging",
@@ -30,69 +60,39 @@
             "source": "Aging-US"
           },
           {
-            "title": "Scientists Reverse 60 Years of Aging in Human Cells ...",
-            "url": "https://scitechdaily.com/scientists-reverse-60-years-of-aging-in-human-cells-turning-80-year-old-cells-into-20-year-olds/",
-            "source": "SciTechDaily"
+            "title": "Mount Sinai Scientists Reverse Aging in Blood Stem Cells ...",
+            "url": "https://www.mountsinai.org/about/newsroom/2025/mount-sinai-scientists-reverse-aging-in-blood-stem-cells-by-targeting-lysosomal-dysfunction",
+            "source": "Mount Sinai"
           }
         ]
       }
     },
     {
-      "title": "Shinya Yamanaka Made Cells Young Again. Can That Reverse Aging?",
-      "url": "https://time.com/collection/longevity-leaders/2026/shinya-yamanaka/",
-      "snippet": "Twenty years after his Nobel-winning discovery, doctors are using Yamanaka's cell-reprogramming breakthrough to treat real patients—and...",
-      "source": "Time Magazine",
-      "date": "Aug 21, 2026",
+      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
+      "url": "https://www.eurekalert.org/news-releases/1146037",
+      "snippet": "He will join a panel discussion titled \"The Machines Curing Us\" on October 6 from 2:00 PM to 2:30 PM at the T3 Frontier stage at the ADNEC...",
+      "source": "EurekAlert!",
+      "date": "Sep 30, 2026",
       "domain": "Longevity/Sports Medicine",
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-23T05:24:06.327119+00:00",
+        "checked_at": "2026-12-25T05:12:31.289429+00:00",
         "independent_sources": [
           {
-            "title": "Chemically induced reprogramming to reverse cellular aging",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373966/",
-            "source": "PMC Home (.gov)"
+            "title": "Insilico Medicine: Main",
+            "url": "https://insilico.com/",
+            "source": "Insilico Medicine"
           },
           {
-            "title": "Verge of the Fountain of Youth - Medical Discovery News",
-            "url": "https://www.utmb.edu/mdnews/welcome/episode/verge-of-the-fountain-of-youth",
-            "source": "The University of Texas Medical Branch - UTMB"
+            "title": "AI Drug Discovery & Development Summit 2026",
+            "url": "https://www.aidrivendrugdevelopment.com/",
+            "source": "AI Drug Discovery & Development Summit"
           },
           {
-            "title": "Reversing age by reprogramming gene expression networks",
-            "url": "https://wyss.harvard.edu/news/reversing-age-by-reprogramming-gene-expression-networks/",
-            "source": "Wyss Institute at Harvard"
-          }
-        ]
-      }
-    },
-    {
-      "title": "The longevity boom is getting ahead of the science",
-      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
-      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
-      "source": "Al Jazeera",
-      "date": "Sep 27, 2026",
-      "domain": "Longevity/Sports Medicine",
-      "verification": {
-        "status": "verified",
-        "method": "cross-reference",
-        "checked_at": "2026-12-23T05:24:07.065675+00:00",
-        "independent_sources": [
-          {
-            "title": "The longevity boom is getting ahead of the science",
-            "url": "https://www.globalwellnesssummit.com/blog/the-longevity-boom-is-getting-ahead-of-the-science/",
-            "source": "Global Wellness Summit"
-          },
-          {
-            "title": "The longevity hype is getting ahead of the science. A ...",
-            "url": "https://www.facebook.com/DavidPerlmutterMd/posts/the-longevity-hype-is-getting-ahead-of-the-science-a-recent-review-examined-whet/1638542447642220/",
-            "source": "Facebook · David Perlmutter, M.D."
-          },
-          {
-            "title": "Bridging expectations and science: a roadmap for the future of ...",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12213962/",
-            "source": "National Institutes of Health (.gov)"
+            "title": "Insilico Medicine launches open-source AI longevity ...",
+            "url": "https://www.drugtargetreview.com/news/insilico-medicine-launches-open-source-ai-longevity-research-toolkit/2136497.article",
+            "source": "Drug Target Review"
           }
         ]
       }

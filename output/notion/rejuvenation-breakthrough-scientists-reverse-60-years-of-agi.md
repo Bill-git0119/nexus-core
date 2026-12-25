@@ -45,7 +45,7 @@ Scientists have turned blood cells from an 80-year-old into neural stem cells wi
 - 原始來源：[Science Daily](https://www.sciencedaily.com/releases/2026/10/261020085013.htm)
 - 佐證來源：[Scientists Reverse 60 Years of Cellular Aging](https://resources.govsci.com/scientists-reverse-60-years-cellular-aging/)
 - 佐證來源：[NEW STUDY: Discovery of Chemical Means to Reverse ...](https://www.aging-us.com/news-room/NEW-STUDY-Discovery-of-Chemical-Means-to-Reverse-Aging-and-Restore-Cellular-Function)
-- 佐證來源：[Scientists Reverse 60 Years of Aging in Human Cells ...](https://scitechdaily.com/scientists-reverse-60-years-of-aging-in-human-cells-turning-80-year-old-cells-into-20-year-olds/)
+- 佐證來源：[Mount Sinai Scientists Reverse Aging in Blood Stem Cells ...](https://www.mountsinai.org/about/newsroom/2025/mount-sinai-scientists-reverse-aging-in-blood-stem-cells-by-targeting-lysosomal-dysfunction)
 
 ### 相關資源
 
@@ -61,7 +61,7 @@ Scientists have turned blood cells from an 80-year-old into neural stem cells wi
 ---
 
 *本文由 Nexus System 自動產生，所有資料均經過驗證，符合零幻覺政策。*
-*產生時間：2026-12-23 05:24 UTC*
+*產生時間：2026-12-25 05:12 UTC*
 
 
-> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：LongevityLab, SportsMedHub, HealthPro）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。
+> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：HealthPro, LongevityLab, SportsMedHub）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。

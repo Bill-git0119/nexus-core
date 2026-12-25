@@ -43,9 +43,9 @@ He will join a panel discussion titled "The Machines Curing Us" on October 6 fro
 ### 參考來源
 
 - 原始來源：[EurekAlert!](https://www.eurekalert.org/news-releases/1146037)
-- 佐證來源：[Highlights by Insilico Medicine (@InSilicoMeds) ...](https://x.com/InSilicoMeds/highlights)
-- 佐證來源：[Hear from Dr. Alex Aliper, Co-Founder & President, Insilico ...](https://www.instagram.com/p/DRg0iG2E6eR/)
-- 佐證來源：[Insilico Medicine: Let AI Discover Drugs *For Us*](https://www.diamandis.com/blog/insilico-medicine-let-ai-discover-drugs-for-us)
+- 佐證來源：[Insilico Medicine: Main](https://insilico.com/)
+- 佐證來源：[AI Drug Discovery & Development Summit 2026](https://www.aidrivendrugdevelopment.com/)
+- 佐證來源：[Insilico Medicine launches open-source AI longevity ...](https://www.drugtargetreview.com/news/insilico-medicine-launches-open-source-ai-longevity-research-toolkit/2136497.article)
 
 ### 相關資源
 
@@ -61,7 +61,7 @@ He will join a panel discussion titled "The Machines Curing Us" on October 6 fro
 ---
 
 *本文由 Nexus System 自動產生，所有資料均經過驗證，符合零幻覺政策。*
-*產生時間：2026-12-11 14:17 UTC*
+*產生時間：2026-12-25 05:12 UTC*
 
 
-> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：LongevityLab, SportsMedHub, HealthPro）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。
+> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：HealthPro, LongevityLab, SportsMedHub）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。

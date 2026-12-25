@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-23T05:24:04.122452+00:00",
+  "generated_at": "2026-12-25T05:12:20.291806+00:00",
   "total_topics": 8,
   "topics": [
     {
-      "title": "Mexico Aims to Keep Taiwan Servers From Inflating Its US Trade Surplus",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus",
-      "snippet": "Mexico has approached Taiwanese officials and manufacturers with a proposal to change how shipments of AI chips and other server components...",
-      "source": "Bloomberg.com",
-      "date": "11 hours ago",
+      "title": "Spies, Front Companies and Smugglers: China’s Hunt for Taiwan’s Chips",
+      "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+      "snippet": "To lure Taiwan's engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
+      "source": "The New York Times",
+      "date": "11 minutes ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
-      "url": "https://finance.yahoo.com/technology/articles/tsmcs-22-6-billion-texas-153000978.html",
-      "snippet": "Interested in Taiwan Semiconductor Manufacturing Company Ltd.? Here are five stocks we like better. Taiwan Semiconductor Manufacturing...",
-      "source": "Yahoo Finance",
-      "date": "2 days ago",
-      "domain": "Semiconductor/Taiwan Stock Supply Chain",
-      "query": "Taiwan semiconductor supply chain news today"
-    },
-    {
-      "title": "[News] U.S. House Passes Chip Export Bill, Taiwan’s ASIC, AI Server and Foundry Orders Face Potential Shifts",
-      "url": "https://www.trendforce.com/news/2026/12/22/news-u-s-house-passes-chip-export-bill-taiwans-asic-ai-server-and-foundry-orders-face-potential-shifts/",
-      "snippet": "Washington's push to tighten chip export controls could reshuffle orders across Taiwan's technology supply chain, creating both risks and...",
-      "source": "TrendForce",
+      "title": "Taiwanese chip exports and orders surge",
+      "url": "https://www.axios.com/2026/12/23/taiwan-chips-exports-ai",
+      "snippet": "Fresh numbers from Taiwan seem to show still-surging demand for its top export: semiconductors. Why it matters: Taiwan stands at the center...",
+      "source": "Axios",
       "date": "1 day ago",
+      "domain": "Semiconductor/Taiwan Stock Supply Chain",
+      "query": "Taiwan semiconductor supply chain news today"
+    },
+    {
+      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
+      "url": "https://www.fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/",
+      "snippet": "TSMC gets paid no matter which AI company wins, and the stock is on sale.",
+      "source": "The Motley Fool",
+      "date": "11 hours ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
@@ -34,9 +34,18 @@
       "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869942",
       "snippet": "Taiwan pledged to comply with new US export control requirements for semiconductors, including advanced artificial intelligence (AI) chips,...",
       "source": "Taipei Times",
-      "date": "13 hours ago",
+      "date": "2 days ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
+    },
+    {
+      "title": "The longevity boom is getting ahead of the science",
+      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
+      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
+      "source": "Al Jazeera",
+      "date": "Sep 27, 2026",
+      "domain": "Longevity/Sports Medicine",
+      "query": "longevity science breakthrough 2026"
     },
     {
       "title": "Rejuvenation breakthrough: Scientists reverse 60 years of aging in human cells",
@@ -48,11 +57,11 @@
       "query": "longevity science breakthrough 2026"
     },
     {
-      "title": "Shinya Yamanaka Made Cells Young Again. Can That Reverse Aging?",
-      "url": "https://time.com/collection/longevity-leaders/2026/shinya-yamanaka/",
-      "snippet": "Twenty years after his Nobel-winning discovery, doctors are using Yamanaka's cell-reprogramming breakthrough to treat real patients—and...",
-      "source": "Time Magazine",
-      "date": "Aug 21, 2026",
+      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
+      "url": "https://www.eurekalert.org/news-releases/1146037",
+      "snippet": "He will join a panel discussion titled \"The Machines Curing Us\" on October 6 from 2:00 PM to 2:30 PM at the T3 Frontier stage at the ADNEC...",
+      "source": "EurekAlert!",
+      "date": "Sep 30, 2026",
       "domain": "Longevity/Sports Medicine",
       "query": "longevity science breakthrough 2026"
     },
@@ -62,15 +71,6 @@
       "snippet": "A new therapy has the potential to cure hundreds of diseases — and even reverse aging.",
       "source": "The New York Times",
       "date": "May 1, 2026",
-      "domain": "Longevity/Sports Medicine",
-      "query": "longevity science breakthrough 2026"
-    },
-    {
-      "title": "The longevity boom is getting ahead of the science",
-      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
-      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
-      "source": "Al Jazeera",
-      "date": "Sep 27, 2026",
       "domain": "Longevity/Sports Medicine",
       "query": "longevity science breakthrough 2026"
     }
