@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:12:31.289518+00:00",
+  "generated_at": "2026-12-27T04:57:37.406136+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
@@ -17,7 +17,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-25T05:12:21.554062+00:00",
+        "checked_at": "2026-12-27T04:57:35.642822+00:00",
         "independent_sources": [
           {
             "title": "The longevity boom is getting ahead of the science",
@@ -30,9 +30,9 @@
             "source": "London School of Business and Research (LSBR)"
           },
           {
-            "title": "Debunking Hype in Longevity Biotech | Omar Shabana ...",
-            "url": "https://www.linkedin.com/posts/omarshabana_the-longevity-boom-is-getting-ahead-of-the-activity-7510283446628331520-a-hI",
-            "source": "LinkedIn · Omar Shabana"
+            "title": "Anti-ageing is big business",
+            "url": "https://www.instagram.com/p/Deq7av_CE3j/",
+            "source": "Instagram · bikeradar"
           }
         ]
       }
@@ -47,7 +47,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-25T05:12:25.560754+00:00",
+        "checked_at": "2026-12-27T04:57:36.692223+00:00",
         "independent_sources": [
           {
             "title": "Scientists Reverse 60 Years of Cellular Aging",
@@ -77,7 +77,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-25T05:12:31.289429+00:00",
+        "checked_at": "2026-12-27T04:57:37.406061+00:00",
         "independent_sources": [
           {
             "title": "Insilico Medicine: Main",

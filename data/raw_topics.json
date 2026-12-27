@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-25T05:12:20.291806+00:00",
+  "generated_at": "2026-12-27T04:57:34.890966+00:00",
   "total_topics": 8,
   "topics": [
     {
-      "title": "Spies, Front Companies and Smugglers: China’s Hunt for Taiwan’s Chips",
+      "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
       "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
       "snippet": "To lure Taiwan's engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
       "source": "The New York Times",
-      "date": "11 minutes ago",
-      "domain": "Semiconductor/Taiwan Stock Supply Chain",
-      "query": "Taiwan semiconductor supply chain news today"
-    },
-    {
-      "title": "Taiwanese chip exports and orders surge",
-      "url": "https://www.axios.com/2026/12/23/taiwan-chips-exports-ai",
-      "snippet": "Fresh numbers from Taiwan seem to show still-surging demand for its top export: semiconductors. Why it matters: Taiwan stands at the center...",
-      "source": "Axios",
       "date": "1 day ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
-      "url": "https://www.fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/",
-      "snippet": "TSMC gets paid no matter which AI company wins, and the stock is on sale.",
-      "source": "The Motley Fool",
-      "date": "11 hours ago",
+      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+      "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-tsmc-makes-chips-203502458.html",
+      "snippet": "Chip stocks fall under a large umbrella that includes a wide variety of semiconductors. There are chips for graphics processing units (GPUs)...",
+      "source": "Yahoo Finance",
+      "date": "8 hours ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "Reactions to new US chip curbs mixed",
-      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869942",
-      "snippet": "Taiwan pledged to comply with new US export control requirements for semiconductors, including advanced artificial intelligence (AI) chips,...",
-      "source": "Taipei Times",
+      "title": "TSMC Has Practically Zero Breathing Room For Its 2nm, 3nm & 5nm Nodes As AI Datacenter Customers Push Wafer Manufacturer’s Foundry Utilization Rate To 97%",
+      "url": "https://wccftech.com/tsmc-2nm-3nm-5nm-nodes-hit-97-percent-utilization-ai-demand/",
+      "snippet": "In a bid to outpace the other, AI datacenters' ambitious expansion is causing a supply choke for Taiwanese manufacturers, including TSMC,...",
+      "source": "Wccftech",
       "date": "2 days ago",
+      "domain": "Semiconductor/Taiwan Stock Supply Chain",
+      "query": "Taiwan semiconductor supply chain news today"
+    },
+    {
+      "title": "Qnity expands Taiwan footprint to meet AI chip demand ...",
+      "url": "https://www.eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand/",
+      "snippet": "Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development...",
+      "source": "eeNews Europe",
+      "date": "1 day ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
