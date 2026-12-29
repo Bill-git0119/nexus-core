@@ -1,13 +1,23 @@
 {
-  "generated_at": "2026-12-27T04:57:37.411702+00:00",
+  "generated_at": "2026-12-29T06:30:07.131420+00:00",
   "source": "/home/runner/work/nexus-core/nexus-core/data/verified_data.json",
-  "total_articles": 3,
+  "total_articles": 4,
   "affiliate_links_loaded": 16,
   "outputs": {
     "notion_dir": "output/notion",
     "ghpages_dir": "output/ghpages"
   },
   "articles": [
+    {
+      "slug": "weekly丨advancing-ai-drug-discovery-longevity-science-insilic",
+      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
+      "domain": "Longevity/Sports Medicine",
+      "domain_zh": "長壽科學／運動醫學",
+      "date": "Sep 30, 2026",
+      "notion_file": "output/notion/weekly丨advancing-ai-drug-discovery-longevity-science-insilic.md",
+      "ghpages_file": "output/ghpages/weekly丨advancing-ai-drug-discovery-longevity-science-insilic.html",
+      "citations_count": 3
+    },
     {
       "slug": "the-longevity-boom-is-getting-ahead-of-the-science",
       "title": "The longevity boom is getting ahead of the science",
@@ -29,13 +39,13 @@
       "citations_count": 3
     },
     {
-      "slug": "weekly丨advancing-ai-drug-discovery-longevity-science-insilic",
-      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
+      "slug": "times-longevity-leaders-are-racing-to-add-good-years-to-your",
+      "title": "TIME's Longevity Leaders Are Racing to Add Good Years to Your Life",
       "domain": "Longevity/Sports Medicine",
       "domain_zh": "長壽科學／運動醫學",
-      "date": "Sep 30, 2026",
-      "notion_file": "output/notion/weekly丨advancing-ai-drug-discovery-longevity-science-insilic.md",
-      "ghpages_file": "output/ghpages/weekly丨advancing-ai-drug-discovery-longevity-science-insilic.html",
+      "date": "Aug 20, 2026",
+      "notion_file": "output/notion/times-longevity-leaders-are-racing-to-add-good-years-to-your.md",
+      "ghpages_file": "output/ghpages/times-longevity-leaders-are-racing-to-add-good-years-to-your.html",
       "citations_count": 3
     }
   ]

@@ -1,42 +1,51 @@
 {
-  "generated_at": "2026-12-27T04:57:34.890966+00:00",
+  "generated_at": "2026-12-29T06:29:59.957250+00:00",
   "total_topics": 8,
   "topics": [
     {
-      "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-      "snippet": "To lure Taiwan's engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
-      "source": "The New York Times",
-      "date": "1 day ago",
+      "title": "Trump calls Taiwan part of China in social media post",
+      "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
+      "snippet": "US President Donald Trump referred to Taiwan as part of China on Sunday, a statement seemingly at odds with longstanding American policy...",
+      "source": "Reuters",
+      "date": "16 hours ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-      "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-tsmc-makes-chips-203502458.html",
-      "snippet": "Chip stocks fall under a large umbrella that includes a wide variety of semiconductors. There are chips for graphics processing units (GPUs)...",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+      "snippet": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his...",
+      "source": "BBC",
+      "date": "22 hours ago",
+      "domain": "Semiconductor/Taiwan Stock Supply Chain",
+      "query": "Taiwan semiconductor supply chain news today"
+    },
+    {
+      "title": "Trump Refuses to Sign AI Chip Bill, Warns of War Over Taiwan",
+      "url": "https://www.lawcommentary.com/articles/trump-ai-chip-bill-china-taiwan-war-warning",
+      "snippet": "President Donald Trump announced on December 27, 2026, that he would allow legislation restricting advanced artificial intelligence chip...",
+      "source": "Law Commentary",
+      "date": "23 hours ago",
+      "domain": "Semiconductor/Taiwan Stock Supply Chain",
+      "query": "Taiwan semiconductor supply chain news today"
+    },
+    {
+      "title": "Cathie Wood’s Flagship ARK Fund Boosted Its Taiwan Semiconductor Stake 29% in Two Weeks. The Stock Is Up 15% This Year",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-flagship-ark-fund-175221184.html",
+      "snippet": "While ARK quietly trimmed its NVIDIA position, Cathie Wood's flagship fund piled into a different link in the AI chain, and company insiders...",
       "source": "Yahoo Finance",
-      "date": "8 hours ago",
+      "date": "13 hours ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "TSMC Has Practically Zero Breathing Room For Its 2nm, 3nm & 5nm Nodes As AI Datacenter Customers Push Wafer Manufacturer’s Foundry Utilization Rate To 97%",
-      "url": "https://wccftech.com/tsmc-2nm-3nm-5nm-nodes-hit-97-percent-utilization-ai-demand/",
-      "snippet": "In a bid to outpace the other, AI datacenters' ambitious expansion is causing a supply choke for Taiwanese manufacturers, including TSMC,...",
-      "source": "Wccftech",
-      "date": "2 days ago",
-      "domain": "Semiconductor/Taiwan Stock Supply Chain",
-      "query": "Taiwan semiconductor supply chain news today"
-    },
-    {
-      "title": "Qnity expands Taiwan footprint to meet AI chip demand ...",
-      "url": "https://www.eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand/",
-      "snippet": "Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development...",
-      "source": "eeNews Europe",
-      "date": "1 day ago",
-      "domain": "Semiconductor/Taiwan Stock Supply Chain",
-      "query": "Taiwan semiconductor supply chain news today"
+      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
+      "url": "https://www.eurekalert.org/news-releases/1146037",
+      "snippet": "He will join a panel discussion titled \"The Machines Curing Us\" on October 6 from 2:00 PM to 2:30 PM at the T3 Frontier stage at the ADNEC...",
+      "source": "EurekAlert!",
+      "date": "Sep 30, 2026",
+      "domain": "Longevity/Sports Medicine",
+      "query": "longevity science breakthrough 2026"
     },
     {
       "title": "The longevity boom is getting ahead of the science",
@@ -57,20 +66,11 @@
       "query": "longevity science breakthrough 2026"
     },
     {
-      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
-      "url": "https://www.eurekalert.org/news-releases/1146037",
-      "snippet": "He will join a panel discussion titled \"The Machines Curing Us\" on October 6 from 2:00 PM to 2:30 PM at the T3 Frontier stage at the ADNEC...",
-      "source": "EurekAlert!",
-      "date": "Sep 30, 2026",
-      "domain": "Longevity/Sports Medicine",
-      "query": "longevity science breakthrough 2026"
-    },
-    {
-      "title": "Longevity Science Is Overhyped. But This Research Really Could Change Humanity.",
-      "url": "https://www.nytimes.com/2026/04/27/magazine/cell-rejuventation-biotech-longevity-research-altos-labs.html",
-      "snippet": "A new therapy has the potential to cure hundreds of diseases — and even reverse aging.",
-      "source": "The New York Times",
-      "date": "May 1, 2026",
+      "title": "TIME's Longevity Leaders Are Racing to Add Good Years to Your Life",
+      "url": "https://time.com/article/2026/08/20/how-time-chose-longevity-leaders/",
+      "snippet": "TIME set out to find some of the most innovative leaders who are starting to show concrete results in helping us to live longer, better.",
+      "source": "Time Magazine",
+      "date": "Aug 20, 2026",
       "domain": "Longevity/Sports Medicine",
       "query": "longevity science breakthrough 2026"
     }

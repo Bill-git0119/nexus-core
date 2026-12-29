@@ -1,12 +1,42 @@
 {
-  "generated_at": "2026-12-27T04:57:37.406136+00:00",
+  "generated_at": "2026-12-29T06:30:07.125294+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
-    "verified": 3,
-    "discarded": 5
+    "verified": 4,
+    "discarded": 4
   },
   "verified_topics": [
+    {
+      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
+      "url": "https://www.eurekalert.org/news-releases/1146037",
+      "snippet": "He will join a panel discussion titled \"The Machines Curing Us\" on October 6 from 2:00 PM to 2:30 PM at the T3 Frontier stage at the ADNEC...",
+      "source": "EurekAlert!",
+      "date": "Sep 30, 2026",
+      "domain": "Longevity/Sports Medicine",
+      "verification": {
+        "status": "verified",
+        "method": "cross-reference",
+        "checked_at": "2026-12-29T06:30:01.116534+00:00",
+        "independent_sources": [
+          {
+            "title": "Insilico Medicine: Main",
+            "url": "https://insilico.com/",
+            "source": "Insilico Medicine"
+          },
+          {
+            "title": "Insilico Medicine launches open-source AI longevity ...",
+            "url": "https://www.drugtargetreview.com/news/insilico-medicine-launches-open-source-ai-longevity-research-toolkit/2136497.article",
+            "source": "Drug Target Review"
+          },
+          {
+            "title": "AI Drug Discovery & Development Summit 2026",
+            "url": "https://www.aidrivendrugdevelopment.com/",
+            "source": "AI Drug Discovery & Development Summit"
+          }
+        ]
+      }
+    },
     {
       "title": "The longevity boom is getting ahead of the science",
       "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
@@ -17,7 +47,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-27T04:57:35.642822+00:00",
+        "checked_at": "2026-12-29T06:30:02.095510+00:00",
         "independent_sources": [
           {
             "title": "The longevity boom is getting ahead of the science",
@@ -47,52 +77,52 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-27T04:57:36.692223+00:00",
+        "checked_at": "2026-12-29T06:30:02.883110+00:00",
         "independent_sources": [
+          {
+            "title": "Rejuvenation breakthrough: Scientists reverse 60 years of ...",
+            "url": "https://regmedfoundation.org/2026/11/13/rejuvenation-breakthrough-scientists-reverse-60-years-of-aging-in-human-cells/",
+            "source": "Regenerative Medicine Foundation |"
+          },
           {
             "title": "Scientists Reverse 60 Years of Cellular Aging",
             "url": "https://resources.govsci.com/scientists-reverse-60-years-cellular-aging/",
             "source": "Government Scientific Source"
           },
           {
-            "title": "NEW STUDY: Discovery of Chemical Means to Reverse ...",
-            "url": "https://www.aging-us.com/news-room/NEW-STUDY-Discovery-of-Chemical-Means-to-Reverse-Aging-and-Restore-Cellular-Function",
-            "source": "Aging-US"
-          },
-          {
-            "title": "Mount Sinai Scientists Reverse Aging in Blood Stem Cells ...",
-            "url": "https://www.mountsinai.org/about/newsroom/2025/mount-sinai-scientists-reverse-aging-in-blood-stem-cells-by-targeting-lysosomal-dysfunction",
-            "source": "Mount Sinai"
+            "title": "Chemically induced reprogramming to reverse cellular aging",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373966/",
+            "source": "PMC Home (.gov)"
           }
         ]
       }
     },
     {
-      "title": "Weekly丨Advancing AI drug discovery & longevity science | Insilico Medicine at three premier global summits in early October",
-      "url": "https://www.eurekalert.org/news-releases/1146037",
-      "snippet": "He will join a panel discussion titled \"The Machines Curing Us\" on October 6 from 2:00 PM to 2:30 PM at the T3 Frontier stage at the ADNEC...",
-      "source": "EurekAlert!",
-      "date": "Sep 30, 2026",
+      "title": "TIME's Longevity Leaders Are Racing to Add Good Years to Your Life",
+      "url": "https://time.com/article/2026/08/20/how-time-chose-longevity-leaders/",
+      "snippet": "TIME set out to find some of the most innovative leaders who are starting to show concrete results in helping us to live longer, better.",
+      "source": "Time Magazine",
+      "date": "Aug 20, 2026",
       "domain": "Longevity/Sports Medicine",
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-27T04:57:37.406061+00:00",
+        "checked_at": "2026-12-29T06:30:07.125263+00:00",
         "independent_sources": [
           {
-            "title": "Insilico Medicine: Main",
-            "url": "https://insilico.com/",
-            "source": "Insilico Medicine"
+            "title": "Introducing TIME's 2026 Longevity Leaders: 12 trailblazers ...",
+            "url": "https://www.facebook.com/time/posts/introducing-times-2026-longevity-leaders-12-trailblazers-on-a-mission-to-help-us/1427837002535628/",
+            "source": "Facebook · TIME"
           },
           {
-            "title": "AI Drug Discovery & Development Summit 2026",
-            "url": "https://www.aidrivendrugdevelopment.com/",
-            "source": "AI Drug Discovery & Development Summit"
+            "title": "Sam Jacobs' Post",
+            "url": "https://www.linkedin.com/posts/samuel-p-jacobs_today-we-continue-to-grow-time-longevity-activity-7496211905976360960-HU8R",
+            "source": "LinkedIn · Sam Jacobs"
           },
           {
-            "title": "Insilico Medicine launches open-source AI longevity ...",
-            "url": "https://www.drugtargetreview.com/news/insilico-medicine-launches-open-source-ai-longevity-research-toolkit/2136497.article",
-            "source": "Drug Target Review"
+            "title": "Introducing TIME's 2026 Longevity Leaders: 12 trailblazers ...",
+            "url": "https://www.instagram.com/p/DcQ2PxzMSt5/",
+            "source": "Instagram · time"
           }
         ]
       }

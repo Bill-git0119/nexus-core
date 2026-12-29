@@ -44,8 +44,8 @@ He will join a panel discussion titled "The Machines Curing Us" on October 6 fro
 
 - 原始來源：[EurekAlert!](https://www.eurekalert.org/news-releases/1146037)
 - 佐證來源：[Insilico Medicine: Main](https://insilico.com/)
-- 佐證來源：[AI Drug Discovery & Development Summit 2026](https://www.aidrivendrugdevelopment.com/)
 - 佐證來源：[Insilico Medicine launches open-source AI longevity ...](https://www.drugtargetreview.com/news/insilico-medicine-launches-open-source-ai-longevity-research-toolkit/2136497.article)
+- 佐證來源：[AI Drug Discovery & Development Summit 2026](https://www.aidrivendrugdevelopment.com/)
 
 ### 相關資源
 
@@ -61,7 +61,7 @@ He will join a panel discussion titled "The Machines Curing Us" on October 6 fro
 ---
 
 *本文由 Nexus System 自動產生，所有資料均經過驗證，符合零幻覺政策。*
-*產生時間：2026-12-27 04:57 UTC*
+*產生時間：2026-12-29 06:30 UTC*
 
 
 > ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：LongevityLab, HealthPro, SportsMedHub）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。
