@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:30:07.125294+00:00",
+  "generated_at": "2026-12-31T05:38:42.748641+00:00",
   "scout_source": "/home/runner/work/nexus-core/nexus-core/data/raw_topics.json",
   "summary": {
     "total_input": 8,
@@ -17,8 +17,13 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-29T06:30:01.116534+00:00",
+        "checked_at": "2026-12-31T05:38:27.026019+00:00",
         "independent_sources": [
+          {
+            "title": "Insilico Medicine (@InSilicoMeds) ...",
+            "url": "https://x.com/InSilicoMeds",
+            "source": "X · InSilicoMeds"
+          },
           {
             "title": "Insilico Medicine: Main",
             "url": "https://insilico.com/",
@@ -28,11 +33,6 @@
             "title": "Insilico Medicine launches open-source AI longevity ...",
             "url": "https://www.drugtargetreview.com/news/insilico-medicine-launches-open-source-ai-longevity-research-toolkit/2136497.article",
             "source": "Drug Target Review"
-          },
-          {
-            "title": "AI Drug Discovery & Development Summit 2026",
-            "url": "https://www.aidrivendrugdevelopment.com/",
-            "source": "AI Drug Discovery & Development Summit"
           }
         ]
       }
@@ -47,7 +47,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-29T06:30:02.095510+00:00",
+        "checked_at": "2026-12-31T05:38:39.725400+00:00",
         "independent_sources": [
           {
             "title": "The longevity boom is getting ahead of the science",
@@ -60,9 +60,9 @@
             "source": "London School of Business and Research (LSBR)"
           },
           {
-            "title": "Anti-ageing is big business",
-            "url": "https://www.instagram.com/p/Deq7av_CE3j/",
-            "source": "Instagram · bikeradar"
+            "title": "The longevity boom is getting ahead of the science",
+            "url": "https://www.instagram.com/p/DdzAty3mksc/",
+            "source": "Instagram · umlegacypress"
           }
         ]
       }
@@ -77,7 +77,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-29T06:30:02.883110+00:00",
+        "checked_at": "2026-12-31T05:38:40.729638+00:00",
         "independent_sources": [
           {
             "title": "Rejuvenation breakthrough: Scientists reverse 60 years of ...",
@@ -107,7 +107,7 @@
       "verification": {
         "status": "verified",
         "method": "cross-reference",
-        "checked_at": "2026-12-29T06:30:07.125263+00:00",
+        "checked_at": "2026-12-31T05:38:42.748618+00:00",
         "independent_sources": [
           {
             "title": "Introducing TIME's 2026 Longevity Leaders: 12 trailblazers ...",
@@ -120,7 +120,7 @@
             "source": "LinkedIn · Sam Jacobs"
           },
           {
-            "title": "Introducing TIME's 2026 Longevity Leaders: 12 trailblazers ...",
+            "title": "Introducing TIME's 2026 Longevity Leaders",
             "url": "https://www.instagram.com/p/DcQ2PxzMSt5/",
             "source": "Instagram · time"
           }

@@ -45,7 +45,7 @@ TIME set out to find some of the most innovative leaders who are starting to sho
 - 原始來源：[Time Magazine](https://time.com/article/2026/08/20/how-time-chose-longevity-leaders/)
 - 佐證來源：[Introducing TIME's 2026 Longevity Leaders: 12 trailblazers ...](https://www.facebook.com/time/posts/introducing-times-2026-longevity-leaders-12-trailblazers-on-a-mission-to-help-us/1427837002535628/)
 - 佐證來源：[Sam Jacobs' Post](https://www.linkedin.com/posts/samuel-p-jacobs_today-we-continue-to-grow-time-longevity-activity-7496211905976360960-HU8R)
-- 佐證來源：[Introducing TIME's 2026 Longevity Leaders: 12 trailblazers ...](https://www.instagram.com/p/DcQ2PxzMSt5/)
+- 佐證來源：[Introducing TIME's 2026 Longevity Leaders](https://www.instagram.com/p/DcQ2PxzMSt5/)
 
 ### 相關資源
 
@@ -61,7 +61,7 @@ TIME set out to find some of the most innovative leaders who are starting to sho
 ---
 
 *本文由 Nexus System 自動產生，所有資料均經過驗證，符合零幻覺政策。*
-*產生時間：2026-12-29 06:30 UTC*
+*產生時間：2026-12-31 05:38 UTC*
 
 
-> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：LongevityLab, HealthPro, SportsMedHub）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。
+> ⚠️ **揭露聲明**：本文包含聯盟行銷連結（合作夥伴：SportsMedHub, HealthPro, LongevityLab）。透過這些連結購買不會增加您的費用，但我們可能獲得少額佣金。
