@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T05:38:42.755128+00:00",
+  "generated_at": "2027-01-01T05:57:54.266105+00:00",
   "source": "/home/runner/work/nexus-core/nexus-core/data/verified_data.json",
-  "total_articles": 4,
+  "total_articles": 3,
   "affiliate_links_loaded": 16,
   "outputs": {
     "notion_dir": "output/notion",
@@ -19,13 +19,13 @@
       "citations_count": 3
     },
     {
-      "slug": "the-longevity-boom-is-getting-ahead-of-the-science",
-      "title": "The longevity boom is getting ahead of the science",
+      "slug": "times-longevity-leaders-are-racing-to-add-good-years-to-your",
+      "title": "TIME's Longevity Leaders Are Racing to Add Good Years to Your Life",
       "domain": "Longevity/Sports Medicine",
       "domain_zh": "長壽科學／運動醫學",
-      "date": "Sep 27, 2026",
-      "notion_file": "output/notion/the-longevity-boom-is-getting-ahead-of-the-science.md",
-      "ghpages_file": "output/ghpages/the-longevity-boom-is-getting-ahead-of-the-science.html",
+      "date": "Aug 20, 2026",
+      "notion_file": "output/notion/times-longevity-leaders-are-racing-to-add-good-years-to-your.md",
+      "ghpages_file": "output/ghpages/times-longevity-leaders-are-racing-to-add-good-years-to-your.html",
       "citations_count": 3
     },
     {
@@ -36,16 +36,6 @@
       "date": "Oct 21, 2026",
       "notion_file": "output/notion/rejuvenation-breakthrough-scientists-reverse-60-years-of-agi.md",
       "ghpages_file": "output/ghpages/rejuvenation-breakthrough-scientists-reverse-60-years-of-agi.html",
-      "citations_count": 3
-    },
-    {
-      "slug": "times-longevity-leaders-are-racing-to-add-good-years-to-your",
-      "title": "TIME's Longevity Leaders Are Racing to Add Good Years to Your Life",
-      "domain": "Longevity/Sports Medicine",
-      "domain_zh": "長壽科學／運動醫學",
-      "date": "Aug 20, 2026",
-      "notion_file": "output/notion/times-longevity-leaders-are-racing-to-add-good-years-to-your.md",
-      "ghpages_file": "output/ghpages/times-longevity-leaders-are-racing-to-add-good-years-to-your.html",
       "citations_count": 3
     }
   ]

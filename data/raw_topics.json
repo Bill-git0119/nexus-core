@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:38:26.242192+00:00",
+  "generated_at": "2027-01-01T05:57:48.488701+00:00",
   "total_topics": 8,
   "topics": [
     {
@@ -7,7 +7,7 @@
       "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
       "snippet": "China accused Taiwan on Wednesday of betraying its own interests for a US export-control ​bill aimed at restricting Beijing's access to...",
       "source": "Reuters",
-      "date": "1 day ago",
+      "date": "2 days ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
@@ -16,25 +16,25 @@
       "url": "https://finance.yahoo.com/technology/articles/china-says-us-chip-curbs-074139990.html",
       "snippet": "Beijing on Wednesday accused Taiwan's ruling Democratic Progressive Party (DPP) of undermining the island's semiconductor industry by...",
       "source": "Yahoo Finance",
-      "date": "22 hours ago",
+      "date": "1 day ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "Taiwan Semiconductor capex could reach $80B in 2027, Wedbush says (TSM)",
-      "url": "https://seekingalpha.com/news/4687518-taiwan-semiconductor-capex-could-reach-80b-in-2027-wedbush-says",
-      "snippet": "Media reports put Taiwan Semiconductor's 2027 capex at roughly $80B, which Wedbush says supports a 2027-28 outlook for semis and hardware.",
-      "source": "Seeking Alpha",
-      "date": "17 hours ago",
+      "title": "Taiwan pushes back against Trump’s suggestions the island is part of China",
+      "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
+      "snippet": "Taiwan has pushed back against U.S. President Donald Trump's repeated suggestions that the self-ruled island is part of China.",
+      "source": "PBS",
+      "date": "2 days ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
     {
-      "title": "Israel's AI boom has a Taiwan problem",
-      "url": "https://www.ynetnews.com/opinions-analysis/article/bktelqzfqg",
-      "snippet": "Analysis: An escalating dispute between Washington and Taipei exposes a vulnerability for Israeli technology: the chips powering the AI...",
-      "source": "Ynetnews",
-      "date": "23 hours ago",
+      "title": "Taiwan sees openings as auto supply chain profits split in two",
+      "url": "https://www.digitimes.com/news/a20261231PD207/supply-chain-automotive-supply-chain-technology-software-automotive.html",
+      "snippet": "Profits in the global auto supply chain are splitting in two. Traditional parts makers are expected to earn an average margin of just 4.5%...",
+      "source": "digitimes",
+      "date": "1 day ago",
       "domain": "Semiconductor/Taiwan Stock Supply Chain",
       "query": "Taiwan semiconductor supply chain news today"
     },
@@ -48,11 +48,11 @@
       "query": "longevity science breakthrough 2026"
     },
     {
-      "title": "The longevity boom is getting ahead of the science",
-      "url": "https://www.aljazeera.com/opinions/2026/9/27/the-longevity-boom-is-getting-ahead-of-the-science",
-      "snippet": "Billions are pouring into anti-ageing biotech, but manipulating ageing has risks we are only beginning to understand.",
-      "source": "Al Jazeera",
-      "date": "Sep 27, 2026",
+      "title": "TIME's Longevity Leaders Are Racing to Add Good Years to Your Life",
+      "url": "https://time.com/article/2026/08/20/how-time-chose-longevity-leaders/",
+      "snippet": "TIME set out to find some of the most innovative leaders who are starting to show concrete results in helping us to live longer, better.",
+      "source": "Time Magazine",
+      "date": "Aug 20, 2026",
       "domain": "Longevity/Sports Medicine",
       "query": "longevity science breakthrough 2026"
     },
@@ -66,11 +66,11 @@
       "query": "longevity science breakthrough 2026"
     },
     {
-      "title": "TIME's Longevity Leaders Are Racing to Add Good Years to Your Life",
-      "url": "https://time.com/article/2026/08/20/how-time-chose-longevity-leaders/",
-      "snippet": "TIME set out to find some of the most innovative leaders who are starting to show concrete results in helping us to live longer, better.",
-      "source": "Time Magazine",
-      "date": "Aug 20, 2026",
+      "title": "Longevity Science Is Overhyped. But This Research Really Could Change Humanity.",
+      "url": "https://www.nytimes.com/2026/04/27/magazine/cell-rejuventation-biotech-longevity-research-altos-labs.html",
+      "snippet": "A new therapy has the potential to cure hundreds of diseases — and even reverse aging.",
+      "source": "The New York Times",
+      "date": "May 1, 2026",
       "domain": "Longevity/Sports Medicine",
       "query": "longevity science breakthrough 2026"
     }
